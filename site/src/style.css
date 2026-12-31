@@ -247,7 +247,6 @@ dialog {
   box-shadow: inset 2px 0 var(--accent);
 }
 .group[aria-pressed='true'] svg {
-  color: var(--accent);
   opacity: 1;
 }
 .group[aria-pressed='true'] span {
@@ -256,7 +255,6 @@ dialog {
 }
 .day .group[aria-pressed='true'] {
   color: #000;
-  font-weight: 700;
 }
 h3 {
   margin: 21px var(--pad) 10px;

@@ -97,9 +97,9 @@ try {
         return [
           getComputedStyle(el).color === text,
           count.color === text,
-          !light || getComputedStyle(el).fontWeight === '700',
-          !light || count.fontWeight === '700',
-          icon.color === accent,
+          !light || getComputedStyle(el).fontWeight === '400',
+          !light || count.fontWeight === '400',
+          icon.color === text,
           icon.opacity,
         ]
       })
@@ -186,7 +186,7 @@ try {
               el.textContent.trim(),
           ),
         ),
-      ['npm', 'GitHub', '语言', '切换主题'],
+      ['NPM', 'GitHub', '语言', '切换主题'],
     )
     assert.deepEqual(
       await page

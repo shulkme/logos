@@ -429,7 +429,7 @@ function App() {
             target="_blank"
             rel="noreferrer"
           >
-            npm <ExternalIcon size={13} />
+            NPM <ExternalIcon size={13} />
           </a>
           <a
             href="https://github.com/shulkme/logos"
