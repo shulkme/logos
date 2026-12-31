@@ -1,0 +1,33 @@
+{
+  "slug": "discord",
+  "name": "Discord",
+  "component": "DiscordLogo",
+  "category": "social",
+  "aliases": [
+    "社群"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.discordapp.com/assets/content/a736b95923ddbc155e828651c92471292e40727655d770a06cec89c48ba0b41f.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Discord_Symbol_Color/Discord-Symbol-Blurple.svg",
+      "originalSha256": "d06eaa51e78a9984ebbd3fbc82f0245ac2ecb5bf0150f537204397c1da5c7bd8",
+      "archiveSha256": "a736b95923ddbc155e828651c92471292e40727655d770a06cec89c48ba0b41f"
+    },
+    "mono": {
+      "source": "https://cdn.discordapp.com/assets/content/aecd9009fd6a24c06c8ce71f6bb84463eaf7252bc5259022fb887b381a428250.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Discord_Symbol_Black/Discord-Symbol-Black.svg",
+      "originalSha256": "2d1bd85831cdab67a5b8c893a218a47c3892b66a9fd073659022b8c8669fff2e",
+      "archiveSha256": "aecd9009fd6a24c06c8ce71f6bb84463eaf7252bc5259022fb887b381a428250"
+    }
+  },
+  "reference": "https://discord.com/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方品牌页独立Symbol彩色与黑色包"
+  }
+}

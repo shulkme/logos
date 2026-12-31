@@ -1,0 +1,29 @@
+{
+  "slug": "sketch",
+  "name": "Sketch",
+  "component": "SketchLogo",
+  "category": "design",
+  "aliases": [
+    "设计"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/sketch/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.sketch.com/assets/pages/about-us/logos.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Logos/Sketch Symbol/Symbol-on-Light-Transparent.svg",
+      "originalSha256": "c38c909a043fcad8b307b42d3cc920068e557b720ee2e12d7943ec4eda07ccad",
+      "archiveSha256": "d147ae5a665e4f1adfa7f02cd5b9f47ee183337aea71d8cd7fbe118da14e5f00"
+    }
+  },
+  "reference": "https://www.sketch.com/about-us/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方包的独立符号为单色，应用图标包为PNG，保留彩色社区稿"
+  }
+}

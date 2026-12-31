@@ -1,0 +1,28 @@
+{
+  "slug": "qwen",
+  "name": "Qwen",
+  "component": "QwenLogo",
+  "category": "ai",
+  "aliases": [
+    "阿里通义千问"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://assets.alicdn.com/g/qwenweb/qwen-chat-fe/0.3.79/static/images/qwen-logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "501a95022bac0d03914ec7605730817386c3e392a6667f75d8582f22917fa914",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/qwen.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://chat.qwen.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官方站点组合标提取蓝色图形，未见单色稿"
+  }
+}

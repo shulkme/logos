@@ -1,0 +1,27 @@
+{
+  "slug": "netflix",
+  "name": "Netflix",
+  "component": "NetflixLogo",
+  "category": "media",
+  "aliases": [
+    "网飞视频"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.netflix.com",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "106da3ca4928620c5396df5753f7bf1ca934e23b8c6285d22281d8d30e75fec1"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/netflix.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://brand.netflix.com/en/assets/logos",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官网独立N，品牌站未找到可直接使用的单色SVG"
+  }
+}

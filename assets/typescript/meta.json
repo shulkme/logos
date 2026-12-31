@@ -1,0 +1,29 @@
+{
+  "slug": "typescript",
+  "name": "TypeScript",
+  "component": "TypeScriptLogo",
+  "category": "dev",
+  "aliases": [
+    "编程语言"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.typescriptlang.org/branding/typescript-design-assets.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "ts-logo-512.svg",
+      "originalSha256": "139ae451b37a00251fe24358191699efa665f63f1c8369cb9dad833159e159e2",
+      "archiveSha256": "35fa9da1bea31bd25c7f5e70f7a8e02c37d12ba3082b58ea123c038c0ee2d9d7"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/typescript.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.typescriptlang.org/branding/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "选用官方方形512版本，包内单色字母不能替代方形图标"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "linear",
+  "name": "Linear",
+  "component": "LinearLogo",
+  "category": "office",
+  "aliases": [
+    "项目管理"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://linear.app/brand",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "6b96640b4ae0f63698aae0d0fc4807abb7b5eae83c972a281ec6bd5be6959dc7"
+    },
+    "mono": {
+      "source": "https://linear.app/brand",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "6b96640b4ae0f63698aae0d0fc4807abb7b5eae83c972a281ec6bd5be6959dc7"
+    }
+  },
+  "reference": "https://linear.app/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用品牌页的独立标志。原色为 Nordic Gray，单色继承文字颜色。"
+  },
+  "darkInvert": true
+}

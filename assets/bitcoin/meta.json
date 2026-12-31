@@ -1,0 +1,27 @@
+{
+  "slug": "bitcoin",
+  "name": "Bitcoin",
+  "component": "BitcoinLogo",
+  "category": "finance",
+  "aliases": [
+    "比特币"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/src/qt/res/src/bitcoin.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "86cdf6d03ddd38ca949e8d8e3f34bbc87abed12baf48bf090ce9e5b2339b3542"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bitcoin.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://bitcoin.org/en/press",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Bitcoin Core 仓库原色矢量，移除外投影并保留橙色渐变。未见配套单色稿。"
+  }
+}

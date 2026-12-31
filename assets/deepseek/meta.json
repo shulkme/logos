@@ -1,0 +1,29 @@
+{
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "component": "DeepSeekLogo",
+  "category": "ai",
+  "aliases": [
+    "深度求索"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fe-static.deepseek.com/chat/favicon.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "90d7e400ca261d28dfb7982bfade335912b3a27a620faee9a787f8a52164fd43"
+    },
+    "mono": {
+      "source": "https://api-docs.deepseek.com/img/logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "a6a972765f694fe01a3cd9a563bce1bfcdb67d57e31d69ee0affd703a1c4f247"
+    }
+  },
+  "reference": "https://www.deepseek.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "聊天站点图标与开发文档黑色图形"
+  }
+}

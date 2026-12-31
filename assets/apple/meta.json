@@ -1,0 +1,30 @@
+{
+  "slug": "apple",
+  "name": "Apple",
+  "component": "AppleLogo",
+  "category": "platform",
+  "aliases": [
+    "苹果"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.apple.com",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "173a4aceb67e416738f3af19eeda9de484cac388914881915dc94e4f6ce77687"
+    },
+    "mono": {
+      "source": "https://www.apple.com",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "173a4aceb67e416738f3af19eeda9de484cac388914881915dc94e4f6ce77687"
+    }
+  },
+  "reference": "https://www.apple.com",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官网导航中的独立苹果标志，移除导航上下留白"
+  }
+}

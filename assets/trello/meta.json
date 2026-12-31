@@ -1,0 +1,29 @@
+{
+  "slug": "trello",
+  "name": "Trello",
+  "component": "TrelloLogo",
+  "category": "office",
+  "aliases": [
+    "看板"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@atlaskit/logo@23.4.1/dist/esm/artifacts/logo-components/trello/icon.js",
+      "origin": "official",
+      "method": "component",
+      "originalSha256": "db69414606ac00db4477946bbbeecd213e5733e66ee7983c729c4b70ce6a0566"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@atlaskit/logo@23.4.1/dist/esm/artifacts/logo-components/trello/icon.js",
+      "origin": "official",
+      "method": "component",
+      "originalSha256": "bb40a44ca83c8f9983bcdb64ebf230f338475f391232236425303f078e14407a"
+    }
+  },
+  "reference": "https://atlassian.design/foundations/logos",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用Atlassian官方组件包独立彩色与主题化矢量"
+  }
+}

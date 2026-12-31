@@ -1,0 +1,29 @@
+{
+  "slug": "react",
+  "name": "React",
+  "component": "ReactLogo",
+  "category": "dev",
+  "aliases": [
+    "前端"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://react.dev/images/brand/logo_dark.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "e5278257e728c9527af74185f73f0715ffde03d713512aded478d832665e8f24"
+    },
+    "mono": {
+      "source": "https://react.dev/images/brand/logo_dark.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "e5278257e728c9527af74185f73f0715ffde03d713512aded478d832665e8f24"
+    }
+  },
+  "reference": "https://react.dev",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用React官网的深色背景品牌图形，单色复用其路径"
+  }
+}

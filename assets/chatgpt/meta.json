@@ -1,0 +1,36 @@
+{
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "component": "ChatGPTLogo",
+  "category": "ai",
+  "aliases": [
+    "OpenAI聊天"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://assets.ctfassets.net/kftzwdyauwt9/1exDDHrBLBTSASb0tFm1dC/ae14d5e40ce969486e52455205d447aa/ChatGPT-logos.zip",
+      "origin": "adapted",
+      "method": "archive",
+      "member": "ChatGPT-logos/SVGs/OAI_ChatGPT_Lockup_Black.svg",
+      "originalSha256": "3db21a3b8a461010a6e653d12ef13f6e67d3a484b8a165a416bd1d5acf48edc4",
+      "archiveSha256": "3d69cea6fba00892a49bdee5446c548f54adb22434bd45dbee8c7b7e3fb946f4",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://assets.ctfassets.net/kftzwdyauwt9/1exDDHrBLBTSASb0tFm1dC/ae14d5e40ce969486e52455205d447aa/ChatGPT-logos.zip",
+      "origin": "adapted",
+      "method": "archive",
+      "member": "ChatGPT-logos/SVGs/OAI_ChatGPT_Lockup_Black.svg",
+      "originalSha256": "3db21a3b8a461010a6e653d12ef13f6e67d3a484b8a165a416bd1d5acf48edc4",
+      "archiveSha256": "3d69cea6fba00892a49bdee5446c548f54adb22434bd45dbee8c7b7e3fb946f4",
+      "extracted": true
+    }
+  },
+  "darkInvert": true,
+  "reference": "https://openai.com/brand/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从ChatGPT官方组合标独立提取首个图形，未混用OpenAI字标"
+  }
+}

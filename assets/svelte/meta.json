@@ -1,0 +1,29 @@
+{
+  "slug": "svelte",
+  "name": "Svelte",
+  "component": "SvelteLogo",
+  "category": "dev",
+  "aliases": [
+    "前端"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/sveltejs/branding/c4dfca6743572087a6aef0e109ffe3d95596e86a/svelte-logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "87df40b8fbb4afb4d720b517c369f7e5f23fb818efc62ad581cb734765c54e1a"
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/sveltejs/branding/master/svelte-logo-cutout.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "cdefe07dfc825a0c3e71ef3cde2343f7b902fdd371e8c8f287de5236a5764b15"
+    }
+  },
+  "reference": "https://github.com/sveltejs/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方仓库原色稿和镂空单色稿"
+  }
+}

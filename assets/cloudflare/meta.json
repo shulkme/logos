@@ -1,0 +1,27 @@
+{
+  "slug": "cloudflare",
+  "name": "Cloudflare",
+  "component": "CloudflareLogo",
+  "category": "cloud",
+  "aliases": [
+    "云服务"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.cloudflare.com/logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "c9ec1d5d5e4b0924666756a70179395c26b010372f8d7eec3539575281cebf1b"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cloudflare.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.cloudflare.com/press/press-kit/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "新闻包仅有位图，官网另提供彩色云形SVG，未见单色稿"
+  }
+}

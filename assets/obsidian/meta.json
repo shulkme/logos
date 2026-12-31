@@ -1,0 +1,27 @@
+{
+  "slug": "obsidian",
+  "name": "Obsidian",
+  "component": "ObsidianLogo",
+  "category": "office",
+  "aliases": [
+    "笔记"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://obsidian.md/images/obsidian-logo-gradient.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "119b01b96c99f736098742c329f440313b6763bd2aea22cafe08179699431280"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/obsidian.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://obsidian.md/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方渐变标志，未找到独立单色版"
+  }
+}

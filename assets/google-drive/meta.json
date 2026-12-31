@@ -1,0 +1,27 @@
+{
+  "slug": "google-drive",
+  "name": "Google Drive",
+  "component": "GoogleDriveLogo",
+  "category": "cloud",
+  "aliases": [
+    "谷歌云端硬盘"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fonts.gstatic.com/s/i/productlogos/drive_2020q4/v8/192px.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "2897441606067de8560ef21fc1357ce314331f5ac233760b22e3de224cc0bb09"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googledrive.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://developers.google.com/drive/api/guides/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Google产品图标服务的Drive矢量，未见独立单色稿"
+  }
+}

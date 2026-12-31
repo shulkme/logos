@@ -1,0 +1,29 @@
+{
+  "slug": "vue",
+  "name": "Vue",
+  "component": "VueLogo",
+  "category": "dev",
+  "aliases": [
+    "Vue.js前端"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/vuejs/art/a1c78b74569b70a25300925b4eacfefcc143b8f6/logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "2367ae20c4a1fe95fea9b03def3b11097bcebaf60ebb744eb96667990599153a"
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/vuejs/art/master/logo-monochrome.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "b43ade160a90347e307954dfc5cb493674724039c49e9a34b2dec534e4968397"
+    }
+  },
+  "reference": "https://github.com/vuejs/art",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方仓库logo与logo-monochrome"
+  }
+}

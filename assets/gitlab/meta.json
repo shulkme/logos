@@ -1,0 +1,33 @@
+{
+  "slug": "gitlab",
+  "name": "GitLab",
+  "component": "GitLabLogo",
+  "category": "dev",
+  "aliases": [
+    "代码"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://about.gitlab.com/images/press/gitlab-logo-500-rgb.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "d8522f9bb83b35bcf0ab6e7fc25a312c26120028af308bec1dd9d20e15c1a615"
+    },
+    "mono": {
+      "source": "https://about.gitlab.com/images/press/gitlab-logo-600-rgb.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "2fd0dd96a81cdb156a74c2b17785a29228def82680d4b8b05bea5b2daf00ef42"
+    }
+  },
+  "reference": "https://about.gitlab.com/press/press-kit/",
+  "palette": [
+    "#171321",
+    "#ffffff"
+  ],
+  "audit": {
+    "date": "2026-12-31",
+    "note": "复核RGB独立图形与黑色版本"
+  }
+}

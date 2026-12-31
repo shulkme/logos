@@ -1,0 +1,31 @@
+{
+  "slug": "docker",
+  "name": "Docker",
+  "component": "DockerLogo",
+  "category": "dev",
+  "aliases": [
+    "容器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/docker/docs/main/assets/images/docs-logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "0a806680844f450af01d3f6ffc6999fc839229b5987cbb034a449ada53f89e6b",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/docker/docs/main/assets/icons/docker-whale.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "af2f349e7430dfc8723a029a4252dde7379b3b3b61dbea45be825ebcf81b4402"
+    }
+  },
+  "reference": "https://docs.docker.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官网品牌文件返回验证页，改取官方文档仓库组合标中的黑色鲸鱼与同版独立单色稿"
+  },
+  "darkInvert": true
+}

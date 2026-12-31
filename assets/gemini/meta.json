@@ -1,0 +1,27 @@
+{
+  "slug": "gemini",
+  "name": "Gemini",
+  "component": "GeminiLogo",
+  "category": "ai",
+  "aliases": [
+    "谷歌Google双子星"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.gstatic.com/images/branding/productlogos/gemini/v1/192px.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "2a60c2610c33938a402dc487286f7ba2b02c9816dd448bb34b58af1099cbc3d5"
+    },
+    "mono": {
+      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemini.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://gemini.google/about/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Google产品图标服务提供矢量星形，另一个渐变文件内嵌位图，未采用"
+  }
+}

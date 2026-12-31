@@ -1,0 +1,27 @@
+{
+  "slug": "notion",
+  "name": "Notion",
+  "component": "NotionLogo",
+  "category": "office",
+  "aliases": [
+    "笔记"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.notion.com",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "1c67137e8de91fd60a39ee2b1bd5f08d5a2c2484c0977a865373d9d0574df558"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/notion.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.notion.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官网导航N图标，黑白双色含白底，未见纯单色图形"
+  }
+}

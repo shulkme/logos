@@ -1,0 +1,28 @@
+{
+  "slug": "reddit",
+  "name": "Reddit",
+  "component": "RedditLogo",
+  "category": "social",
+  "aliases": [
+    "红迪论坛"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://redditinc.com/hubfs/Reddit%20Inc/Content/Brand%20Page/Reddit_Lockup_Logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "08fa0553a017d23ac43e75454eede96ac75bfee4d91efd2d8c0dec38659d76c0",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/reddit.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.redditinc.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官方组合标提取Snoo图形，未见单色稿"
+  }
+}

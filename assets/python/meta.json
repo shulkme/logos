@@ -1,0 +1,27 @@
+{
+  "slug": "python",
+  "name": "Python",
+  "component": "PythonLogo",
+  "category": "dev",
+  "aliases": [
+    "编程语言"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/python.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.python.org/community/logos/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "去除官方独立 SVG 底部的椭圆投影及对应留白，保留两条原始路径和蓝黄渐变。单色沿用社区稿。"
+  }
+}

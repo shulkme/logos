@@ -1,0 +1,34 @@
+{
+  "slug": "framer",
+  "name": "Framer",
+  "component": "FramerLogo",
+  "category": "design",
+  "aliases": [
+    "网页设计"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://framerusercontent.com/assets/ldex5rfG76arww78bPw2EUHsRJU.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Framer Logos/Framer Icon/Framer Icon Black.svg",
+      "originalSha256": "492b7fec06a06b9ff1f4460fcb2658ca1550d772988e95f2de08b30322f93cb8",
+      "archiveSha256": "32c6f42affd7047d2732876588d96f5f070571a03c6d90e21035e3da858b7db5"
+    },
+    "mono": {
+      "source": "https://framerusercontent.com/assets/ldex5rfG76arww78bPw2EUHsRJU.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Framer Logos/Framer Icon/Framer Icon Black.svg",
+      "originalSha256": "492b7fec06a06b9ff1f4460fcb2658ca1550d772988e95f2de08b30322f93cb8",
+      "archiveSha256": "32c6f42affd7047d2732876588d96f5f070571a03c6d90e21035e3da858b7db5"
+    }
+  },
+  "reference": "https://www.framer.com/brand/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "品牌包的黑色独立标"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "chrome",
+  "name": "Chrome",
+  "component": "ChromeLogo",
+  "category": "platform",
+  "aliases": [
+    "谷歌浏览器Google"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.google.com/chrome/static/images/chrome-logo-m100.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "1357dd965397a99cbc937ddd2345a9897d527f7229c8b0f2aeebac97680cc66d"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlechrome.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.google.com/chrome/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Chrome官网M100标志，未见独立单色稿"
+  }
+}

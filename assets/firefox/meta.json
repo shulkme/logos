@@ -1,0 +1,27 @@
+{
+  "slug": "firefox",
+  "name": "Firefox",
+  "component": "FirefoxLogo",
+  "category": "platform",
+  "aliases": [
+    "火狐浏览器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.firefox.com/media/img/logos/firefox/firefox-logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "18c6deace9a2f4e9629ea3afa64216e0353d8672e820e8145dc3ad22ae92c87e"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/firefox.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.firefox.com/en-US/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方产品站标志，品牌站访问受限，未查到对应单色稿"
+  }
+}

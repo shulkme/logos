@@ -1,0 +1,29 @@
+{
+  "slug": "paypal",
+  "name": "PayPal",
+  "component": "PayPalLogo",
+  "category": "finance",
+  "aliases": [
+    "贝宝支付"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-mark-color.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "8766a4211434d2c318fbfa412ea9633b385ecf1cab6119f8894019d91ed7e027"
+    },
+    "mono": {
+      "source": "https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-mark-monotone.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "8b45dc5f98541051b80d46e4a1761d133a16732a290c85dd890caefbe38244b6"
+    }
+  },
+  "reference": "https://newsroom.paypal-corp.com/media-resources",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "PayPal官方CDN的彩色和Monotone图形"
+  }
+}

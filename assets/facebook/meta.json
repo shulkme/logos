@@ -1,0 +1,35 @@
+{
+  "slug": "facebook",
+  "name": "Facebook",
+  "component": "FacebookLogo",
+  "category": "social",
+  "aliases": [
+    "脸书"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://about.meta.com/brand/resources/facebook/logo",
+      "origin": "adapted",
+      "method": "ai",
+      "member": "Facebook_Logo_Primary.ai",
+      "originalSha256": "a42665224623b81d1b52842bc2a239dcc81bba88c1f251b94ddf70abec0bccb4",
+      "archiveSha256": "5c51e2c9c2377b1656a3294b391ed4a42f88dd8c46fc05b98d3bc27affc97f3a",
+      "aiSha256": "64c6215ccf409d1eeba355388611286d633cb2da28cf959b75840c273e68d241"
+    },
+    "mono": {
+      "source": "https://about.meta.com/brand/resources/facebook/logo",
+      "origin": "adapted",
+      "method": "ai",
+      "member": "Facebook_Logo_Secondary.ai",
+      "originalSha256": "35674280e307b48f745ce0f543619c4a28fac4849cde51188440f3718b733fa7",
+      "archiveSha256": "5c51e2c9c2377b1656a3294b391ed4a42f88dd8c46fc05b98d3bc27affc97f3a",
+      "aiSha256": "a5013e906ca4a92d857c0ad3cd16c6fed56dc5599e25d975431500dd83d0be6a"
+    }
+  },
+  "reference": "https://about.meta.com/brand/resources/facebook/logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "品牌包仅有AI和PNG，将两个AI文件内的矢量页转换为SVG"
+  }
+}

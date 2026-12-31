@@ -1,0 +1,29 @@
+{
+  "slug": "dropbox",
+  "name": "Dropbox",
+  "component": "DropboxLogo",
+  "category": "cloud",
+  "aliases": [
+    "网盘"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://brand.dropbox.com/logo",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "c142d0d711829f644feb652d0c90d487708fba9a0b381c2da60bdb920adc39d3"
+    },
+    "mono": {
+      "source": "https://brand.dropbox.com/logo",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "6f200894f3027995a8693b9f30e49caeb8a8d2940a4bd1323d6ed70a23788131"
+    }
+  },
+  "reference": "https://brand.dropbox.com/logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "品牌页的蓝色标志与单色标志，原色预览裁去展示画布留白"
+  }
+}

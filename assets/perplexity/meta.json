@@ -1,0 +1,32 @@
+{
+  "slug": "perplexity",
+  "name": "Perplexity",
+  "component": "PerplexityLogo",
+  "category": "ai",
+  "aliases": [
+    "搜索"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://perplexity.ai/favicon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "00180a688c194d684a69b247769cdf24a7720712256dbe0f334f97e8a15821e4",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://perplexity.ai/favicon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "00180a688c194d684a69b247769cdf24a7720712256dbe0f334f97e8a15821e4",
+      "extracted": true
+    }
+  },
+  "reference": "https://perplexity.ai/favicon.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网 SVG 图标提取独立图形，去掉方形底板，保留透明镂空。原色使用黑色，单色继承文字颜色。"
+  },
+  "darkInvert": true
+}

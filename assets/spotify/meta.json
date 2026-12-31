@@ -1,0 +1,33 @@
+{
+  "slug": "spotify",
+  "name": "Spotify",
+  "component": "SpotifyLogo",
+  "category": "media",
+  "aliases": [
+    "音乐"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Primary_Logo_Green_RGB.svg",
+      "originalSha256": "ead72f82725038389cca09f439fdb7807640e122500c934f2500c7036bf40dbb",
+      "archiveSha256": "7e1983c32004db74a8e4a5c705e1bffcf11b829f6da74c52d678621238e2846d"
+    },
+    "mono": {
+      "source": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Primary_Logo_Black_RGB.svg",
+      "originalSha256": "5595afea0e6f009b1dd8529511204d0fd5ca035e49c85409d1697063b3c27a05",
+      "archiveSha256": "7e1983c32004db74a8e4a5c705e1bffcf11b829f6da74c52d678621238e2846d"
+    }
+  },
+  "reference": "https://developer.spotify.com/documentation/design",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方图标包绿色与黑色RGB文件"
+  }
+}

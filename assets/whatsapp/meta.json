@@ -1,0 +1,33 @@
+{
+  "slug": "whatsapp",
+  "name": "WhatsApp",
+  "component": "WhatsAppLogo",
+  "category": "social",
+  "aliases": [
+    "通讯"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+      "origin": "official",
+      "method": "archive",
+      "member": "Brand Resource Center Page Downloads/01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Green_RGB_2026.svg",
+      "originalSha256": "f7b1311db718533e671645f57cd94b92f0e006e61d7e6581a80675fc5a478fc4",
+      "archiveSha256": "31cd2eaacb0abfd3640e51cb807c21dafba872e3aff8e520ff20ee6a1b01498f"
+    },
+    "mono": {
+      "source": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+      "origin": "official",
+      "method": "archive",
+      "member": "Brand Resource Center Page Downloads/01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Black_RGB_2026.svg",
+      "originalSha256": "dea0d50de5d2e53320246d7172a2b8e84a999caa7798cd91681e63831cba6ed9",
+      "archiveSha256": "31cd2eaacb0abfd3640e51cb807c21dafba872e3aff8e520ff20ee6a1b01498f"
+    }
+  },
+  "reference": "https://about.meta.com/brand/resources/whatsapp/whatsapp-brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方品牌包Digital_Glyph的绿色和黑色RGB文件"
+  }
+}

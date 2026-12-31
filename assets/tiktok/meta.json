@@ -1,0 +1,27 @@
+{
+  "slug": "tiktok",
+  "name": "TikTok",
+  "component": "TikTokLogo",
+  "category": "media",
+  "aliases": [
+    "抖音国际版"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.tiktok.com/creators/creator-portal/",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "ef1e49c283be5014474d44fea2739fe805a755ba9be383a81c2cb9dee50cf1b3"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tiktok.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.tiktok.com/about/brand-resources/en/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "创作者官网彩色标志，品牌页未查到对应单色音符"
+  }
+}

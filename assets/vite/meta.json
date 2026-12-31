@@ -1,0 +1,29 @@
+{
+  "slug": "vite",
+  "name": "Vite",
+  "component": "ViteLogo",
+  "category": "dev",
+  "aliases": [
+    "构建工具"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/voidzero-dev/community-design-resources/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vite/vite-icon-color-bracketless.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "83da26745c88cb90bd2e558205ef6f0f4699e03ca6132b17f110f056cf1a41a0"
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/voidzero-dev/community-design-resources/55902097229cf01cf2a4ceb376f992f5cf306756/brand-assets/vite/vite-icon-color-bracketless.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "83da26745c88cb90bd2e558205ef6f0f4699e03ca6132b17f110f056cf1a41a0"
+    }
+  },
+  "reference": "https://github.com/voidzero-dev/community-design-resources",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用官方无括号版 vite-icon-color-bracketless.svg。单色稿沿用同一闪电轮廓。"
+  }
+}

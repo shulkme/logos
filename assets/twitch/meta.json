@@ -1,0 +1,33 @@
+{
+  "slug": "twitch",
+  "name": "Twitch",
+  "component": "TwitchLogo",
+  "category": "media",
+  "aliases": [
+    "直播"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://brand.twitch.com/uploads/Twitch-Brand.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Twitch Brand/Twitch Logos/02. Glitch/01. Twitch Purple/glitch_flat_purple.svg",
+      "originalSha256": "7d18ac0c4b836855f913d51e88e97cb3cf2e0deabe8b21ef5c744a5dbe40e078",
+      "archiveSha256": "d892d03a52af30f5734c8f39fa4e46f07f48a79b5b7432441f833028e4cd14a8"
+    },
+    "mono": {
+      "source": "https://brand.twitch.com/uploads/Twitch-Brand.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Twitch Brand/Twitch Logos/02. Glitch/02. Black Ops/glitch_flat_black-ops.svg",
+      "originalSha256": "158807169dd60427c44748895ec0ff6d0e06629259e95b8b5f4a8fa0c9851f3b",
+      "archiveSha256": "d892d03a52af30f5734c8f39fa4e46f07f48a79b5b7432441f833028e4cd14a8"
+    }
+  },
+  "reference": "https://brand.twitch.tv",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方包内Glitch紫色和黑色版本，保留白色内衬"
+  }
+}

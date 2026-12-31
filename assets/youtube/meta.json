@@ -1,0 +1,28 @@
+{
+  "slug": "youtube",
+  "name": "YouTube",
+  "component": "YouTubeLogo",
+  "category": "media",
+  "aliases": [
+    "谷歌视频Google油管"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.youtube.com",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "838f24c391e0e60a9df1a2a9e23d6d94fe2b8628e12bc7ce1de5fa03a20a5be3",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/youtube.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.youtube.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网组合标提取播放图形，未见独立单色稿"
+  }
+}

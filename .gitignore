@@ -1,0 +1,13 @@
+node_modules/
+dist/
+preview/
+site/public/generated/
+.tmp/
+*.tgz
+.env
+.env.*
+.npmrc
+*.log
+.DS_Store
+.vscode/
+.idea/

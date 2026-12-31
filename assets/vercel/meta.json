@@ -1,0 +1,34 @@
+{
+  "slug": "vercel",
+  "name": "Vercel",
+  "component": "VercelLogo",
+  "category": "cloud",
+  "aliases": [
+    "部署"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://k2mkucxia43oc7fa.public.blob.vercel-storage.com/front/press/vercel-assets.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Vercel/icon/light/vercel-icon-light.svg",
+      "originalSha256": "178d63338a92fe0082c9a55623a62367c284aa3376112154abc37d7246a9e13d",
+      "archiveSha256": "2243f5d67b7e5465f8630500fd1e9164d8bdcf664c16210be678caf430c47ad4"
+    },
+    "mono": {
+      "source": "https://k2mkucxia43oc7fa.public.blob.vercel-storage.com/front/press/vercel-assets.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Vercel/icon/light/vercel-icon-light.svg",
+      "originalSha256": "178d63338a92fe0082c9a55623a62367c284aa3376112154abc37d7246a9e13d",
+      "archiveSha256": "2243f5d67b7e5465f8630500fd1e9164d8bdcf664c16210be678caf430c47ad4"
+    }
+  },
+  "reference": "https://vercel.com/geist/brands",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方黑色三角形"
+  }
+}

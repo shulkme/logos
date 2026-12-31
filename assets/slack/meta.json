@@ -1,0 +1,27 @@
+{
+  "slug": "slack",
+  "name": "Slack",
+  "component": "SlackLogo",
+  "category": "office",
+  "aliases": [
+    "协作"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://a.slack-edge.com/1f40066/marketing/img/nav/logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "1f40066b694020057218c46eb2a11982b278d89b2dc8f96a21e4ea04e2b9db3b"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/slack.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://slack.com/media-kit",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "媒体页的独立彩色标，品牌中心无法连接，未见独立单色稿"
+  }
+}

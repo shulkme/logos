@@ -1,0 +1,38 @@
+{
+  "slug": "github",
+  "name": "GitHub",
+  "component": "GitHubLogo",
+  "category": "dev",
+  "aliases": [
+    "代码"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://brand.github.com/GitHub_Logos.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "GitHub Logos/SVG/GitHub_Invertocat_Black.svg",
+      "originalSha256": "693d7abe6f899646cc2e96856723b45e95f71885a54910b2749f6decdf7e1ee1",
+      "archiveSha256": "05273b4e3255e68c82fabe1343c42fc4f8233c38f67a785422959f6d2c47bbcf"
+    },
+    "mono": {
+      "source": "https://brand.github.com/GitHub_Logos.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "GitHub Logos/SVG/GitHub_Invertocat_Black.svg",
+      "originalSha256": "693d7abe6f899646cc2e96856723b45e95f71885a54910b2749f6decdf7e1ee1",
+      "archiveSha256": "05273b4e3255e68c82fabe1343c42fc4f8233c38f67a785422959f6d2c47bbcf"
+    }
+  },
+  "reference": "https://brand.github.com/foundations/logo",
+  "darkInvert": true,
+  "palette": [
+    "#000000",
+    "#ffffff"
+  ],
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方Invertocat黑色无额外留白版"
+  }
+}

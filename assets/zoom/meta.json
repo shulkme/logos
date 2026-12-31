@@ -1,0 +1,25 @@
+{
+  "slug": "zoom",
+  "name": "Zoom",
+  "component": "ZoomLogo",
+  "category": "office",
+  "aliases": [
+    "视频会议"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/zoom-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/zoom-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.zoom.com/en/about/media-kit/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "媒体包提供 PNG 字标，下载页SVG是会议等子产品图标，未找到匹配的Z矢量"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "blender",
+  "name": "Blender",
+  "component": "BlenderLogo",
+  "category": "design",
+  "aliases": [
+    "三维建模"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/blender/blender/c90c5498ec8de644582665a5d8c661c0c1fb5c1c/release/freedesktop/icons/scalable/apps/blender.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "fd18ae29afd0743a6eee912fdfab71476f6da0f6699a16c1ecd7db7ea8a5de59"
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/blender/blender/c90c5498ec8de644582665a5d8c661c0c1fb5c1c/release/datafiles/icons_svg/blender.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "6ce4eadaa830d3fa1b55ef2189234fb775f9da01ebee43e09fcdb012201e92e8"
+    }
+  },
+  "reference": "https://www.blender.org/about/logo/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "品牌包仅有带字组合标，改用Blender仓库应用图标和单色图标"
+  }
+}

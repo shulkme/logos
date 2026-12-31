@@ -1,0 +1,28 @@
+{
+  "slug": "asana",
+  "name": "Asana",
+  "component": "AsanaLogo",
+  "category": "office",
+  "aliases": [
+    "协作"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://asana.com/brand",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "8a951a5126a6b1de833f5354102ba995eec1003cc76e79dd8401c890d987c1b5",
+      "extracted": true
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/asana.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://asana.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网组合标提取三圆图形，未见独立单色稿"
+  }
+}

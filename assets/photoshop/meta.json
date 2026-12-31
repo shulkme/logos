@@ -1,0 +1,27 @@
+{
+  "slug": "photoshop",
+  "name": "Photoshop",
+  "component": "PhotoshopLogo",
+  "category": "design",
+  "aliases": [
+    "Adobe图像"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://adobe.io/shared/icons/ps_appicon_64.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "ab2e2dc2cff99db20c52ac794b08c12766c0635bc49b57500d26e1a754d5ccbc"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobephotoshop.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://developer.adobe.com/photoshop/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Adobe开发者站独立PS应用图标，未见单色稿"
+  }
+}

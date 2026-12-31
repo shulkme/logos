@@ -1,0 +1,33 @@
+{
+  "slug": "cursor",
+  "name": "Cursor",
+  "component": "CursorLogo",
+  "category": "ai",
+  "aliases": [
+    "编辑器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/brand/cursor-brand-assets.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "General Logos/Cube/SVG/CUBE_25D.svg",
+      "originalSha256": "b988bb319a68358fd4ba751ab3813e82c8bb04e6c2f2ed913889a9b621471b14",
+      "archiveSha256": "97488a7751914e60f9ff532bc33810cdeaebdddc017548abe6ca2bc29bbc3928"
+    },
+    "mono": {
+      "source": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/brand/cursor-brand-assets.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "General Logos/Cube/SVG/CUBE_2D_LIGHT.svg",
+      "originalSha256": "c483c02f78eb2619778fdd959e72a9adfac4844854472cd2653d4cbfd60e4d71",
+      "archiveSha256": "97488a7751914e60f9ff532bc33810cdeaebdddc017548abe6ca2bc29bbc3928"
+    }
+  },
+  "reference": "https://cursor.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方素材包中的2.5D立方体与2D单色立方体"
+  }
+}

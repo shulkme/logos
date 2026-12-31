@@ -1,0 +1,29 @@
+{
+  "slug": "claude",
+  "name": "Claude",
+  "component": "ClaudeLogo",
+  "category": "ai",
+  "aliases": [
+    "Anthropic克劳德"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://claude.com/icon.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "b150888bc7257af83e3b85d3c2be4294f88986026f8168f6c12fc1fde6697350"
+    },
+    "mono": {
+      "source": "https://claude.com/icon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "b150888bc7257af83e3b85d3c2be4294f88986026f8168f6c12fc1fde6697350"
+    }
+  },
+  "reference": "https://claude.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官网图标为单一橙色，单色版复用原路径"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "gmail",
+  "name": "Gmail",
+  "component": "GmailLogo",
+  "category": "office",
+  "aliases": [
+    "谷歌邮箱Google"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fonts.gstatic.com/s/i/productlogos/gmail_2020q4/v8/192px.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "4a255e631f5e08a0426ec385148d216eb5fe42c82ffa8097b7e44622c6862a6e"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gmail.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://workspace.google.com/products/gmail/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Google产品图标服务的Gmail矢量，未见独立单色稿"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "figma",
+  "name": "Figma",
+  "component": "FigmaLogo",
+  "category": "design",
+  "aliases": [
+    "设计"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.sanity.io/files/599r6htc/regionalized/9200bce6d92988205ab756696d291c8adcf1ff5b.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Figma Brand Assets/Figma Icon (Full-color)/Figma Icon (Full-color).svg",
+      "originalSha256": "9798b710e015c7f3fa6101779e323568d6a5a022651d427021262ce850467b07",
+      "archiveSha256": "20bf518e6901634e613d6bfbe53ab8534e795157c0f11b1f68c86dd984c291b2"
+    },
+    "mono": {
+      "source": "https://cdn.sanity.io/files/599r6htc/regionalized/9200bce6d92988205ab756696d291c8adcf1ff5b.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "Figma Brand Assets/Figma Icon (Mono-line)/Figma Icon (Mono-line black).svg",
+      "originalSha256": "c759da483f0f430a7a4afe29de55a6804d4598601e54234c805c87f396d81376",
+      "archiveSha256": "20bf518e6901634e613d6bfbe53ab8534e795157c0f11b1f68c86dd984c291b2"
+    }
+  },
+  "reference": "https://www.figma.com/using-the-figma-brand/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "品牌包中的Full-color与Mono-line"
+  }
+}

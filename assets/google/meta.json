@@ -1,0 +1,27 @@
+{
+  "slug": "google",
+  "name": "Google",
+  "component": "GoogleLogo",
+  "category": "platform",
+  "aliases": [
+    "谷歌"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.gstatic.com/images/branding/productlogos/googleg/v6/192px.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "21d0adda4aaf75159aaab4f401f3f1855e8920a0c6b34fd4bb58ee733b406106"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/google.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://about.google/brand-resource-center/brand-elements/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "Google产品图标服务的四色G，未见独立单色稿"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "vscode",
+  "name": "VS Code",
+  "component": "VSCodeLogo",
+  "category": "dev",
+  "aliases": [
+    "微软编辑器Microsoft"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://code.visualstudio.com/assets/branding/visual-studio-code-icons.zip",
+      "origin": "official",
+      "method": "archive",
+      "member": "visual-studio-code-icons/vscode.svg",
+      "originalSha256": "74ad401c6487a0dc5af1f6b2935556ab2d3553ae45effc7e1697b4d117d046b6",
+      "archiveSha256": "04c5292a117bbc619f1ce574cc59b6c5e2e26374d6e64b92619e848612f2d9cb"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/visualstudiocode.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://code.visualstudio.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方包中另一个版本是灰阶高光稿，未作为可换色单色稿"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "microsoft",
+  "name": "Microsoft",
+  "component": "MicrosoftLogo",
+  "category": "platform",
+  "aliases": [
+    "微软"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://learn.microsoft.com/en-us/entra/identity-platform/media/howto-add-branding-in-apps/ms-symbollockup_mssymbol_19.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "929f48f88c8ca7f3f5d294be47ec4caf51acc28ac25340c19a903125d7ecd84a"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoft.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "微软身份平台提供的四色方块，未用Windows图标替代单色"
+  }
+}
