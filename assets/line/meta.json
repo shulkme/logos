@@ -1,0 +1,29 @@
+{
+  "slug": "line",
+  "name": "LINE",
+  "component": "LineLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "连我",
+    "赖"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/line.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/line.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://line.me/en/logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用品牌色 #06C755。"
+  }
+}

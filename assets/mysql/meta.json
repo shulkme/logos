@@ -1,0 +1,29 @@
+{
+  "slug": "mysql",
+  "name": "MySQL",
+  "component": "MySQLLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "关系数据库"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/mysql-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/mysql-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.mysql.com/about/legal/logos.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版沿用独立标志轮廓。"
+  },
+  "darkInvert": true
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "squarespace",
+  "name": "Squarespace",
+  "component": "SquarespaceLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "建站",
+    "商城"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/squarespace/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/squarespace.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.squarespace.com/logo-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

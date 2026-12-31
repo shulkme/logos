@@ -1,0 +1,25 @@
+{
+  "slug": "azure",
+  "name": "Microsoft Azure",
+  "component": "AzureLogo",
+  "category": "cloud",
+  "aliases": [
+    "微软云"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/microsoft-azure/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftazure.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/microsoft/vscode-azureresourcegroups/blob/0a06362e82170fd7f8dc2496286825b1a69cc42b/resources/azure.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

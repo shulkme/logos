@@ -1,0 +1,32 @@
+{
+  "slug": "microsoft-word",
+  "name": "Microsoft Word",
+  "component": "MicrosoftWordLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "微软文档",
+    "办公",
+    "Office"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/word_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "fef9d7fc114f0c5d55e6d50c6d8d3fc40ed69f1122d9adf1780dfa57ad40af79"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftword.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

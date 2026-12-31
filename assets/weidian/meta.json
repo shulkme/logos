@@ -1,0 +1,31 @@
+{
+  "slug": "weidian",
+  "name": "微店",
+  "component": "WeidianLogo",
+  "category": "ecommerce",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "Weidian",
+    "微店商城",
+    "微店卖家"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://si.geilicdn.com/img-7e7f000001729350f0470a21a21b-unadjust_120_64.png",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://si.geilicdn.com/img-7e7f000001729350f0470a21a21b-unadjust_120_64.png",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.weidian.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "根据微店官网导航栏 120 × 64 PNG 手工绘制矢量轮廓，两个版本均将店字镂空。"
+  },
+  "darkInvert": true
+}

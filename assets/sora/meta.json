@@ -1,0 +1,26 @@
+{
+  "slug": "sora",
+  "name": "Sora",
+  "component": "SoraLogo",
+  "category": "ai",
+  "aliases": [
+    "视频生成",
+    "OpenAI"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/sora-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/sora.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://sora.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

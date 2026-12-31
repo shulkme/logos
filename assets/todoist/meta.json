@@ -1,0 +1,29 @@
+{
+  "slug": "todoist",
+  "name": "Todoist",
+  "component": "TodoistLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "待办清单",
+    "任务"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/todoist-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/todoist.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://doist.com/press",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

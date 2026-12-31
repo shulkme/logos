@@ -1,0 +1,26 @@
+{
+  "slug": "adobe-lightroom",
+  "name": "Adobe Lightroom",
+  "component": "AdobeLightroomLogo",
+  "category": "design",
+  "aliases": [
+    "摄影",
+    "修图"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/adobe-lightroom/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobelightroom.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.adobe.com/creativecloud.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

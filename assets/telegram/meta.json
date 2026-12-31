@@ -3,6 +3,11 @@
   "name": "Telegram",
   "component": "TelegramLogo",
   "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations",
+    "communication"
+  ],
   "aliases": [
     "电报"
   ],

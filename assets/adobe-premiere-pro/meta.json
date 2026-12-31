@@ -1,0 +1,26 @@
+{
+  "slug": "adobe-premiere-pro",
+  "name": "Adobe Premiere Pro",
+  "component": "AdobePremiereProLogo",
+  "category": "design",
+  "aliases": [
+    "视频剪辑",
+    "PR"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/adobe-premiere/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobepremierepro.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.adobe.com/creativecloud.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "signal",
+  "name": "Signal",
+  "component": "SignalLogo",
+  "category": "social",
+  "aliases": [
+    "私密通讯",
+    "信号"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/signal/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/signal.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://signal.org/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

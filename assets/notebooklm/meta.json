@@ -1,0 +1,26 @@
+{
+  "slug": "notebooklm",
+  "name": "NotebookLM",
+  "component": "NotebookLMLogo",
+  "category": "ai",
+  "aliases": [
+    "谷歌笔记",
+    "资料问答"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/notebook-lm/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/notebooklm.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://notebooklm.google.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Lobe Icons。"
+  }
+}

@@ -3,6 +3,11 @@
   "name": "Discord",
   "component": "DiscordLogo",
   "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations",
+    "communication"
+  ],
   "aliases": [
     "社群"
   ],

@@ -1,0 +1,26 @@
+{
+  "slug": "epic-games",
+  "name": "Epic Games",
+  "component": "EpicGamesLogo",
+  "category": "media",
+  "aliases": [
+    "游戏商城"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/epicgames.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/epicgames.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://dev.epicgames.com/docs/services/en-US/EpicAccountServices/DesignGuidelines/index.html#epicgamesbrandguidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #313131。"
+  },
+  "darkInvert": true
+}

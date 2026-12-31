@@ -3,8 +3,13 @@
   "name": "Google Drive",
   "component": "GoogleDriveLogo",
   "category": "cloud",
+  "additionalCategories": [
+    "integrations"
+  ],
   "aliases": [
-    "谷歌云端硬盘"
+    "谷歌云端硬盘",
+    "云存储",
+    "Storage"
   ],
   "status": "draft",
   "variants": {

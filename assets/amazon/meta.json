@@ -1,0 +1,32 @@
+{
+  "slug": "amazon",
+  "name": "Amazon",
+  "component": "AmazonLogo",
+  "category": "ecommerce",
+  "additionalCategories": [
+    "oauth",
+    "brands",
+    "integrations"
+  ],
+  "aliases": [
+    "亚马逊",
+    "Amazon.com"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Amazon_icon.svg",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.amazon.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Wikimedia Commons 的字母与微笑箭头图形，移除重复路径。"
+  },
+  "darkInvert": true
+}

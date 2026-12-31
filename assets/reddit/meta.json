@@ -3,6 +3,10 @@
   "name": "Reddit",
   "component": "RedditLogo",
   "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
   "aliases": [
     "红迪论坛"
   ],

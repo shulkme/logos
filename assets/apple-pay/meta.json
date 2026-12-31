@@ -1,0 +1,34 @@
+{
+  "slug": "apple-pay",
+  "name": "Apple Pay",
+  "component": "ApplePayLogo",
+  "category": "payment",
+  "aliases": [
+    "苹果支付",
+    "ApplePay"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "a691e9bde7aeba27f263dec6b8dac78bf53df37e711e8b3e527e9d07e6dea7bb",
+      "member": "Apple Pay Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+      "originalSha256": "66baf110b86c1f1ae01a0e28985970d3827465e6aba6be54d5142a6d1eaa803c"
+    },
+    "mono": {
+      "source": "https://developer.apple.com/apple-pay/marketing/Apple-Pay-Mark.zip",
+      "origin": "adapted",
+      "method": "archive",
+      "archiveSha256": "a691e9bde7aeba27f263dec6b8dac78bf53df37e711e8b3e527e9d07e6dea7bb",
+      "member": "Apple Pay Mark/SVG/Apple_Pay_Mark_RGB_041619.svg",
+      "originalSha256": "66baf110b86c1f1ae01a0e28985970d3827465e6aba6be54d5142a6d1eaa803c"
+    }
+  },
+  "reference": "https://developer.apple.com/apple-pay/marketing/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Apple Pay 官方受理标志，单色版将内框改为透明镂空。"
+  }
+}

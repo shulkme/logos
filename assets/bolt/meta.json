@@ -1,0 +1,35 @@
+{
+  "slug": "bolt",
+  "name": "Bolt.new",
+  "component": "BoltLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
+  "aliases": [
+    "应用生成",
+    "StackBlitz",
+    "编程助手"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://bolt.new/static/favicon.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "ffb613a563d769368b996d03b91e8683b645d251a9a27f4cd8a7414715468523"
+    },
+    "mono": {
+      "source": "https://bolt.new/static/favicon.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "ffb613a563d769368b996d03b91e8683b645d251a9a27f4cd8a7414715468523"
+    }
+  },
+  "reference": "https://bolt.new",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网图标提取小写 b 标志，去掉底板和内阴影。"
+  },
+  "darkInvert": true
+}

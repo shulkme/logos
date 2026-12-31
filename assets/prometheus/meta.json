@@ -1,0 +1,26 @@
+{
+  "slug": "prometheus",
+  "name": "Prometheus",
+  "component": "PrometheusLogo",
+  "category": "ops",
+  "aliases": [
+    "普罗米修斯",
+    "指标"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/prometheus/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/prometheus.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://prometheus.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

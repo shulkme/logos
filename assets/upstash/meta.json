@@ -1,0 +1,29 @@
+{
+  "slug": "upstash",
+  "name": "Upstash",
+  "component": "UpstashLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "无服务器缓存",
+    "Redis"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/upstash-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/upstash.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://upstash.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

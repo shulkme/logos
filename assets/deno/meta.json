@@ -1,0 +1,25 @@
+{
+  "slug": "deno",
+  "name": "Deno",
+  "component": "DenoLogo",
+  "category": "dev",
+  "aliases": [
+    "运行时"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/deno/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/deno.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/denoland/docs/blob/5dee713844c7447f80acd4093caa9d350d80bf36/static/img/logo.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

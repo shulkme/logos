@@ -3,6 +3,10 @@
   "name": "Supabase",
   "component": "SupabaseLogo",
   "category": "cloud",
+  "additionalCategories": [
+    "integrations",
+    "data"
+  ],
   "aliases": [
     "数据库"
   ],

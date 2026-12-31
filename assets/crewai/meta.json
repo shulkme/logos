@@ -1,0 +1,28 @@
+{
+  "slug": "crewai",
+  "name": "CrewAI",
+  "component": "CrewAILogo",
+  "category": "ai",
+  "aliases": [
+    "多智能体",
+    "框架",
+    "智能体",
+    "Agent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/crewai-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/crewai.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://crewai.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

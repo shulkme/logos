@@ -1,0 +1,27 @@
+{
+  "slug": "mozilla",
+  "name": "Mozilla",
+  "component": "MozillaLogo",
+  "category": "brands",
+  "aliases": [
+    "谋智",
+    "火狐"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mozilla.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mozilla.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://brand.mozilla.com/document/36",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #161616。"
+  },
+  "darkInvert": true
+}

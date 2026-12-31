@@ -1,0 +1,30 @@
+{
+  "slug": "shopee",
+  "name": "Shopee",
+  "component": "ShopeeLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "虾皮",
+    "虾皮购物"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://shopee.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "acd5c787a31342eb2556c57c7960e729544a41cbec327c7abd977e32ad090bfe"
+    },
+    "mono": {
+      "source": "https://shopee.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "acd5c787a31342eb2556c57c7960e729544a41cbec327c7abd977e32ad090bfe"
+    }
+  },
+  "reference": "https://shopee.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网内联组合标取出购物袋图形，原色版指定品牌橙。"
+  }
+}

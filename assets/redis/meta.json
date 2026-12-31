@@ -1,0 +1,29 @@
+{
+  "slug": "redis",
+  "name": "Redis",
+  "component": "RedisLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "缓存",
+    "键值存储"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/redis/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/redis.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://redis.io/brand-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

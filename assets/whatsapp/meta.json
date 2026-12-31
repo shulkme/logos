@@ -3,8 +3,15 @@
   "name": "WhatsApp",
   "component": "WhatsAppLogo",
   "category": "social",
+  "additionalCategories": [
+    "integrations",
+    "communication"
+  ],
   "aliases": [
-    "通讯"
+    "通讯",
+    "社交链接",
+    "WhatsApp Business",
+    "WhatsApp 商业版"
   ],
   "status": "draft",
   "variants": {

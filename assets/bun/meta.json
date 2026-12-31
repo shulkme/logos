@@ -1,0 +1,26 @@
+{
+  "slug": "bun",
+  "name": "Bun",
+  "component": "BunLogo",
+  "category": "dev",
+  "aliases": [
+    "运行时",
+    "包管理"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/bun/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bun.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://bun.sh/press-kit",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

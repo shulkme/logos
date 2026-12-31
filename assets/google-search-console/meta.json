@@ -1,0 +1,30 @@
+{
+  "slug": "google-search-console",
+  "name": "Google Search Console",
+  "component": "GoogleSearchConsoleLogo",
+  "category": "marketing",
+  "aliases": [
+    "谷歌搜索站长",
+    "GSC",
+    "SEO"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/google-search-console/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesearchconsole.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://search.google.com/search-console",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "additionalCategories": [
+    "integrations"
+  ]
+}

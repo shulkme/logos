@@ -3,8 +3,15 @@
   "name": "GitHub",
   "component": "GitHubLogo",
   "category": "dev",
+  "additionalCategories": [
+    "oauth",
+    "social",
+    "integrations",
+    "brands"
+  ],
   "aliases": [
-    "代码"
+    "代码",
+    "社交链接"
   ],
   "status": "draft",
   "variants": {

@@ -1,0 +1,27 @@
+{
+  "slug": "power-bi",
+  "name": "Power BI",
+  "component": "PowerBILogo",
+  "category": "office",
+  "aliases": [
+    "微软商业智能",
+    "报表",
+    "Microsoft"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/microsoft-power-bi/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/powerbi.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://docs.microsoft.com/en-us/power-platform/guidance/icons",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

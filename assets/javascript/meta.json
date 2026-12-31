@@ -1,0 +1,26 @@
+{
+  "slug": "javascript",
+  "name": "JavaScript",
+  "component": "JavaScriptLogo",
+  "category": "dev",
+  "aliases": [
+    "前端",
+    "JS"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/javascript/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/javascript.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

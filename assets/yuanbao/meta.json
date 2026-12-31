@@ -1,0 +1,27 @@
+{
+  "slug": "yuanbao",
+  "name": "Yuanbao",
+  "component": "YuanbaoLogo",
+  "category": "ai",
+  "aliases": [
+    "腾讯元宝",
+    "混元",
+    "Tencent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/yuanbao-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/yuanbao.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://yuanbao.tencent.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的原色和单色图形。"
+  }
+}

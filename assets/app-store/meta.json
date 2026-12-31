@@ -1,0 +1,26 @@
+{
+  "slug": "app-store",
+  "name": "App Store",
+  "component": "AppStoreLogo",
+  "category": "platform",
+  "aliases": [
+    "苹果商店",
+    "应用下载"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/apple-app-store/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/appstore.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://developer.apple.com/app-store",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "amd",
+  "name": "AMD",
+  "component": "AMDLogo",
+  "category": "brands",
+  "aliases": [
+    "超威半导体"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/amd/",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/amd/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.amd.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从 SVG Logos 的 AMD 组合标志中提取独立箭头，原色和单色共用图形，单色使用 currentColor。"
+  },
+  "darkInvert": true
+}

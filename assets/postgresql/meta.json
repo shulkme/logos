@@ -1,0 +1,30 @@
+{
+  "slug": "postgresql",
+  "name": "PostgreSQL",
+  "component": "PostgreSQLLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "关系数据库",
+    "Postgres",
+    "PG"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/postgresql/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/postgresql.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://wiki.postgresql.org/wiki/Logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

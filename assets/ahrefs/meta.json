@@ -1,0 +1,32 @@
+{
+  "slug": "ahrefs",
+  "name": "Ahrefs",
+  "component": "AhrefsLogo",
+  "category": "marketing",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "SEO",
+    "外链分析",
+    "关键词研究"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://static.ahrefs.com/favicon.svg",
+      "origin": "official",
+      "originalSha256": "109324eecbafc9fdad6a3e7a665c3537aa74cc09de08df0ec2931a93e1e55559"
+    },
+    "mono": {
+      "source": "https://static.ahrefs.com/favicon.svg",
+      "origin": "adapted",
+      "originalSha256": "109324eecbafc9fdad6a3e7a665c3537aa74cc09de08df0ec2931a93e1e55559"
+    }
+  },
+  "reference": "https://ahrefs.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网独立字母图标，单色沿用相同路径。"
+  }
+}

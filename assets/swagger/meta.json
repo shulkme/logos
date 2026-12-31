@@ -1,0 +1,26 @@
+{
+  "slug": "swagger",
+  "name": "Swagger",
+  "component": "SwaggerLogo",
+  "category": "dev",
+  "aliases": [
+    "API文档",
+    "OpenAPI"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/swagger/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/swagger.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://swagger.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

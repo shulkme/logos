@@ -1,0 +1,34 @@
+{
+  "slug": "okta",
+  "name": "Okta",
+  "component": "OktaLogo",
+  "category": "dev",
+  "additionalCategories": [
+    "security"
+  ],
+  "aliases": [
+    "身份认证",
+    "SSO"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/okta.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "32bafe3e66f9fbebca3a11f6799c024cb102f6c8c2a07f74a0e91e7297af663f"
+    },
+    "mono": {
+      "source": "https://www.okta.com/content/dam/okta---digital/en_us/images/header/logos/okta.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "32bafe3e66f9fbebca3a11f6799c024cb102f6c8c2a07f74a0e91e7297af663f"
+    }
+  },
+  "reference": "https://www.okta.com/press-room/media-assets/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "取官网组合标中的独立光环，使用深色。"
+  }
+}

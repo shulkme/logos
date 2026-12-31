@@ -1,0 +1,30 @@
+{
+  "slug": "alipay",
+  "name": "Alipay",
+  "component": "AlipayLogo",
+  "category": "payment",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "支付宝",
+    "蚂蚁",
+    "Ant"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/alipay.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/alipay.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.alipay.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用该库标注的品牌色。"
+  }
+}

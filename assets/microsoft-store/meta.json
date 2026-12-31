@@ -1,0 +1,26 @@
+{
+  "slug": "microsoft-store",
+  "name": "Microsoft Store",
+  "component": "MicrosoftStoreLogo",
+  "category": "platform",
+  "aliases": [
+    "微软商店",
+    "应用下载"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftstore.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftstore.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/microsoft/fluentui-system-icons/blob/4c58d8fb4d8549b9af9f7db8764d5d154df796c2/assets/Store%20Microsoft/SVG/ic_fluent_store_microsoft_24_regular.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #005FB8。"
+  }
+}

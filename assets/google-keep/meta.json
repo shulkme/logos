@@ -1,0 +1,28 @@
+{
+  "slug": "google-keep",
+  "name": "Google Keep",
+  "component": "GoogleKeepLogo",
+  "category": "office",
+  "aliases": [
+    "谷歌笔记",
+    "便笺"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fonts.gstatic.com/s/i/productlogos/keep_2020q4/v8/192px.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "138247e02c142d07404fd24b041bd27097b120e6d3d29c8e088195e24dd6c1ca"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlekeep.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://about.google/brand-resource-center/logos-list/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Google 官方产品图标。单色版采用 Simple Icons。"
+  }
+}

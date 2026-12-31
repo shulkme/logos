@@ -1,0 +1,26 @@
+{
+  "slug": "jenkins",
+  "name": "Jenkins",
+  "component": "JenkinsLogo",
+  "category": "ops",
+  "aliases": [
+    "持续集成",
+    "CI"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/jenkins/",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/jenkins.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://get.jenkins.io/art/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从 SVG Logos 组合标拆出人物图形，单色采用 Simple Icons。"
+  }
+}

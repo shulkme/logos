@@ -1,0 +1,31 @@
+{
+  "slug": "minimax",
+  "name": "MiniMax",
+  "component": "MiniMaxLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
+  "aliases": [
+    "稀宇科技",
+    "海螺",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/minimax-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/minimax.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.minimax.io/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的原色和单色图形。"
+  }
+}

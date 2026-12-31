@@ -1,0 +1,31 @@
+{
+  "slug": "fireworks-ai",
+  "name": "Fireworks AI",
+  "component": "FireworksAILogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "推理服务",
+    "模型托管",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/fireworks-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/fireworks.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://fireworks.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

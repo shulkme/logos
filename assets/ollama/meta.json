@@ -1,0 +1,33 @@
+{
+  "slug": "ollama",
+  "name": "Ollama",
+  "component": "OllamaLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers",
+    "integrations"
+  ],
+  "aliases": [
+    "羊驼",
+    "本地模型",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/ollama.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/ollama.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://ollama.com/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 的羊驼轮廓，原色版使用黑色。"
+  }
+}

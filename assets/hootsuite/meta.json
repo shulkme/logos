@@ -1,0 +1,28 @@
+{
+  "slug": "hootsuite",
+  "name": "Hootsuite",
+  "component": "HootsuiteLogo",
+  "category": "business",
+  "additionalCategories": [
+    "marketing"
+  ],
+  "aliases": [
+    "社交运营"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/hootsuite-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hootsuite.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://hootsuite.widencollective.com/portals/bafpk5oo/bafpk5oo/MediaKitAssets/c/b9e3a7bb-aca7-48d7-90ed-cff5898aafd0",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

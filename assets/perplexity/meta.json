@@ -3,8 +3,13 @@
   "name": "Perplexity",
   "component": "PerplexityLogo",
   "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
   "aliases": [
-    "搜索"
+    "搜索",
+    "大模型",
+    "LLM"
   ],
   "status": "draft",
   "variants": {

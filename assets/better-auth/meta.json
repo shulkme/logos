@@ -1,0 +1,26 @@
+{
+  "slug": "better-auth",
+  "name": "Better Auth",
+  "component": "BetterAuthLogo",
+  "category": "security",
+  "aliases": [
+    "登录认证框架"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/betterauth.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/betterauth.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/better-auth/better-auth/blob/fd62eba1d0ec71b3abb17ece92a4aae0c3c85270/docs/public/branding/better-auth-logo-light.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

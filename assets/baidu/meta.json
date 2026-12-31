@@ -1,0 +1,29 @@
+{
+  "slug": "baidu",
+  "name": "Baidu",
+  "component": "BaiduLogo",
+  "category": "platform",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "百度",
+    "百度账号"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/baidu.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/baidu.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.baidu.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用品牌色 #2932E1。"
+  }
+}

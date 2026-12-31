@@ -1,0 +1,25 @@
+{
+  "slug": "antigravity",
+  "name": "Google Antigravity",
+  "component": "AntigravityLogo",
+  "category": "ai",
+  "aliases": [
+    "谷歌编程编辑器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://antigravity.google",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

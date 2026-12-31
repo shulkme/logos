@@ -3,6 +3,12 @@
   "name": "Slack",
   "component": "SlackLogo",
   "category": "office",
+  "additionalCategories": [
+    "oauth",
+    "integrations",
+    "brands",
+    "communication"
+  ],
   "aliases": [
     "协作"
   ],

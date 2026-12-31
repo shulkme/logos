@@ -1,0 +1,29 @@
+{
+  "slug": "kakaotalk",
+  "name": "KakaoTalk",
+  "component": "KakaoTalkLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "韩国聊天",
+    "Kakao"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/kakaotalk.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/kakaotalk.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:KakaoTalk_logo.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FFCD00。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "rust",
+  "name": "Rust",
+  "component": "RustLogo",
+  "category": "dev",
+  "aliases": [
+    "编程语言"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/rust/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/rust.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.rust-lang.org",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

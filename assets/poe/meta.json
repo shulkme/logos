@@ -1,0 +1,28 @@
+{
+  "slug": "poe",
+  "name": "Poe",
+  "component": "PoeLogo",
+  "category": "ai",
+  "aliases": [
+    "聊天",
+    "聚合平台",
+    "Quora"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/poe-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/poe.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://poe.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  },
+  "darkInvert": true
+}

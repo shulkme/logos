@@ -1,0 +1,30 @@
+{
+  "slug": "bluesky",
+  "name": "Bluesky",
+  "component": "BlueskyLogo",
+  "category": "social",
+  "aliases": [
+    "蓝天",
+    "ATProto"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://bsky.social/about",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "8facce41529d4bd71e1e54a31dd79a23e811ed918ae23e48628abb2d020e00a1"
+    },
+    "mono": {
+      "source": "https://bsky.social/about",
+      "origin": "official",
+      "method": "inline",
+      "originalSha256": "8facce41529d4bd71e1e54a31dd79a23e811ed918ae23e48628abb2d020e00a1"
+    }
+  },
+  "reference": "https://bsky.social/about",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网内联蝴蝶图形，原色版指定蓝色。"
+  }
+}

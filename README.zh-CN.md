@@ -2,9 +2,11 @@
 
 [English](https://github.com/shulkme/logos/blob/main/README.md) · **简体中文**
 
-面向 React 的产品图标库。首版收录 54 个产品，每个产品都提供原色和单色 SVG。用 `mono` 切换版本，支持 TypeScript 类型提示和按产品 tree shaking。
+面向 React 的产品图标库。共收录 505 个产品，每个产品都提供原色和单色 SVG。用 `mono` 切换版本，支持 TypeScript 类型提示和按产品 tree shaking。
 
 [浏览与下载](https://shulkme.github.io/logos/) · [素材来源](https://github.com/shulkme/logos/blob/main/AUDIT.md) · [反馈问题](https://github.com/shulkme/logos/issues)
+
+可以按使用场景查找[插件集成](https://shulkme.github.io/logos/?category=integrations)、[AI 供应商](https://shulkme.github.io/logos/?category=providers)、[OAuth 登录](https://shulkme.github.io/logos/?category=oauth)和[社交媒体](https://shulkme.github.io/logos/?category=social)图标。同一产品可以出现在多个分类里，使用同一个 React 组件。
 
 ## 安装
 

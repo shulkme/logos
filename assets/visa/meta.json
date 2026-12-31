@@ -1,0 +1,32 @@
+{
+  "slug": "visa",
+  "name": "Visa",
+  "component": "VisaLogo",
+  "category": "payment",
+  "aliases": [
+    "维萨",
+    "维萨卡",
+    "信用卡"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.visa.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "37a4ba9cdfde35aa628d1870c77fc4bda22c1571f0ffc854364cb2ad1fa89755"
+    },
+    "mono": {
+      "source": "https://www.visa.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "37a4ba9cdfde35aa628d1870c77fc4bda22c1571f0ffc854364cb2ad1fa89755"
+    }
+  },
+  "reference": "https://www.visa.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网内联路径，将白色字标适配为深蓝色和继承色。"
+  },
+  "darkInvert": true
+}

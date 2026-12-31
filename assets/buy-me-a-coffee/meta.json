@@ -1,0 +1,26 @@
+{
+  "slug": "buy-me-a-coffee",
+  "name": "Buy Me a Coffee",
+  "component": "BuyMeACoffeeLogo",
+  "category": "social",
+  "aliases": [
+    "创作者赞助",
+    "请喝咖啡"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/buymeacoffee.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/buymeacoffee.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.buymeacoffee.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FFDD00。"
+  }
+}

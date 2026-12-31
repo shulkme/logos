@@ -1,0 +1,40 @@
+{
+  "slug": "openai",
+  "name": "OpenAI",
+  "component": "OpenAILogo",
+  "category": "providers",
+  "additionalCategories": [
+    "integrations",
+    "brands",
+    "ai"
+  ],
+  "aliases": [
+    "开放人工智能",
+    "GPT",
+    "GPT模型",
+    "大模型",
+    "LLM",
+    "Open AI"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://openai.com/favicon.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "ed615b8fd9703863918daae6106396a42926fd167abc1bcad4aca860ff0f7ba6"
+    },
+    "mono": {
+      "source": "https://openai.com/favicon.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "ed615b8fd9703863918daae6106396a42926fd167abc1bcad4aca860ff0f7ba6"
+    }
+  },
+  "reference": "https://openai.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网图标取出结形路径，移除背景和主题切换样式。"
+  },
+  "darkInvert": true
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "hashnode",
+  "name": "Hashnode",
+  "component": "HashnodeLogo",
+  "category": "social",
+  "aliases": [
+    "开发者博客"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/hashnode-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hashnode.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://hashnode.com/media",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

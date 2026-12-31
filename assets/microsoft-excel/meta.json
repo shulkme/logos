@@ -1,0 +1,34 @@
+{
+  "slug": "microsoft-excel",
+  "name": "Microsoft Excel",
+  "component": "MicrosoftExcelLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "微软表格",
+    "电子表格",
+    "Office",
+    "表格",
+    "Spreadsheet"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/excel_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "da91a550409ab355e664188a00135bc93603e5a8f53df3eeed8abc2ab3db8d71"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftexcel.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

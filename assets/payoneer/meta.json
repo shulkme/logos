@@ -1,0 +1,26 @@
+{
+  "slug": "payoneer",
+  "name": "Payoneer",
+  "component": "PayoneerLogo",
+  "category": "payment",
+  "aliases": [
+    "派安盈",
+    "跨境收款"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/payoneer.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/payoneer.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.payoneer.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FF4800。"
+  }
+}

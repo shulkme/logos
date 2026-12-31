@@ -1,0 +1,26 @@
+{
+  "slug": "prestashop",
+  "name": "PrestaShop",
+  "component": "PrestaShopLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "开源商城"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/prestashop-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/prestashop-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://prestashop.com/brand-book",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版沿用独立标志轮廓。"
+  },
+  "darkInvert": true
+}

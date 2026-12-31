@@ -1,0 +1,31 @@
+{
+  "slug": "hunyuan",
+  "name": "Hunyuan",
+  "component": "HunyuanLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "腾讯混元",
+    "Tencent",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/hunyuan-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/hunyuan.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://hunyuan.tencent.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

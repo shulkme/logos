@@ -1,0 +1,31 @@
+{
+  "slug": "brevo",
+  "name": "Brevo",
+  "component": "BrevoLogo",
+  "category": "marketing",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "邮件营销",
+    "Sendinblue",
+    "邮件",
+    "Email"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/brevo.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/brevo.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.brevo.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #0B996E。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "fly-io",
+  "name": "Fly.io",
+  "component": "FlyIOLogo",
+  "category": "cloud",
+  "aliases": [
+    "应用托管"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/fly-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/flydotio.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://fly.io/docs/about/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

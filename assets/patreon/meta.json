@@ -1,0 +1,27 @@
+{
+  "slug": "patreon",
+  "name": "Patreon",
+  "component": "PatreonLogo",
+  "category": "social",
+  "aliases": [
+    "会员赞助",
+    "创作者"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/patreon.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/patreon.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.patreon.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #000000。"
+  },
+  "darkInvert": true
+}

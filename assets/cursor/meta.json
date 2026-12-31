@@ -3,6 +3,9 @@
   "name": "Cursor",
   "component": "CursorLogo",
   "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
   "aliases": [
     "编辑器"
   ],

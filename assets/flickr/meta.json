@@ -1,0 +1,27 @@
+{
+  "slug": "flickr",
+  "name": "Flickr",
+  "component": "FlickrLogo",
+  "category": "social",
+  "aliases": [
+    "雅虎",
+    "相册",
+    "摄影"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/flickr-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/flickr.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.flickr.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

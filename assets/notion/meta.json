@@ -3,6 +3,10 @@
   "name": "Notion",
   "component": "NotionLogo",
   "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "brands"
+  ],
   "aliases": [
     "笔记"
   ],

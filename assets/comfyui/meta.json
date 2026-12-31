@@ -1,0 +1,26 @@
+{
+  "slug": "comfyui",
+  "name": "ComfyUI",
+  "component": "ComfyUILogo",
+  "category": "ai",
+  "aliases": [
+    "图像生成",
+    "工作流"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/comfyui-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/comfyui.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://comfy.org",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

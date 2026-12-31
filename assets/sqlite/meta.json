@@ -1,0 +1,26 @@
+{
+  "slug": "sqlite",
+  "name": "SQLite",
+  "component": "SQLiteLogo",
+  "category": "data",
+  "aliases": [
+    "嵌入式数据库"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/sqlite.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/sqlite.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #003B57。"
+  },
+  "darkInvert": true
+}

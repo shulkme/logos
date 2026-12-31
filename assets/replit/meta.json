@@ -1,0 +1,29 @@
+{
+  "slug": "replit",
+  "name": "Replit",
+  "component": "ReplitLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
+  "aliases": [
+    "在线编程",
+    "应用搭建"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/replit-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/replit.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://replit.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

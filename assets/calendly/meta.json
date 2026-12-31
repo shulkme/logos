@@ -1,0 +1,29 @@
+{
+  "slug": "calendly",
+  "name": "Calendly",
+  "component": "CalendlyLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "会议预约",
+    "日程"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/calendly.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/calendly.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://calendly.com/newsroom",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #006BFF。"
+  }
+}

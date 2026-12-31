@@ -1,0 +1,29 @@
+{
+  "slug": "grafana",
+  "name": "Grafana",
+  "component": "GrafanaLogo",
+  "category": "ops",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "仪表盘",
+    "监控"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/grafana/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/grafana.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://grafana.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

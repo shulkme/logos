@@ -1,0 +1,27 @@
+{
+  "slug": "copilot",
+  "name": "Microsoft Copilot",
+  "component": "CopilotLogo",
+  "category": "ai",
+  "aliases": [
+    "微软助手",
+    "微软",
+    "Copilot"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/copilot-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/copilot.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://copilot.microsoft.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的原色和单色图形。"
+  }
+}

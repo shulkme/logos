@@ -1,0 +1,32 @@
+{
+  "slug": "wechat-pay",
+  "name": "WeChat Pay",
+  "component": "WeChatPayLogo",
+  "category": "payment",
+  "aliases": [
+    "微信支付",
+    "微信钱包",
+    "WeixinPay",
+    "腾讯财付通"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://td.cdn-go.cn/enterprise_payment/v0.1.2/logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "6aebeffa9dd2b23fe985f57d1c83579294e8387e6518e5e372d8c4b353df549d"
+    },
+    "mono": {
+      "source": "https://td.cdn-go.cn/enterprise_payment/v0.1.2/logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "6aebeffa9dd2b23fe985f57d1c83579294e8387e6518e5e372d8c4b353df549d"
+    }
+  },
+  "reference": "https://pay.weixin.qq.com/material/brand.shtml",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "取微信支付官网导航组合标中的勾形气泡，使用微信绿。"
+  }
+}

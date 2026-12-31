@@ -1,0 +1,27 @@
+{
+  "slug": "aliexpress",
+  "name": "AliExpress",
+  "component": "AliExpressLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "速卖通",
+    "全球速卖通",
+    "阿里巴巴"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://github.com/shulkme/logos/blob/main/assets/aliexpress/color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://github.com/shulkme/logos/blob/main/assets/aliexpress/color.svg",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.aliexpress.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用项目贡献的四路径购物袋图形，保留红橙配色，单色版将提手镂空。"
+  }
+}

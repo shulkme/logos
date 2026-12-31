@@ -1,0 +1,37 @@
+{
+  "slug": "x",
+  "name": "X",
+  "component": "XLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
+  "aliases": [
+    "推特",
+    "Twitter",
+    "X.com",
+    "X (Twitter)"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://x.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "b0f93678df5e670707103b3fdf523ad09db946de4822fbbe5f3c374bc3ef91df"
+    },
+    "mono": {
+      "source": "https://x.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "b0f93678df5e670707103b3fdf523ad09db946de4822fbbe5f3c374bc3ef91df"
+    }
+  },
+  "reference": "https://x.com/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网内联图形取出 X 路径，移除叠加效果。"
+  }
+}

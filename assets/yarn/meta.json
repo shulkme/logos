@@ -1,0 +1,25 @@
+{
+  "slug": "yarn",
+  "name": "Yarn",
+  "component": "YarnLogo",
+  "category": "dev",
+  "aliases": [
+    "包管理器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/yarn/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/yarn.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/yarnpkg/assets/blob/76d30ca2aebed5b73ea8131d972218fb860bd32d/yarn-kitten-circle.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

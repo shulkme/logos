@@ -1,0 +1,30 @@
+{
+  "slug": "solana",
+  "name": "Solana",
+  "component": "SolanaLogo",
+  "category": "crypto",
+  "aliases": [
+    "索拉纳",
+    "SOL"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/solana-foundation/solana-com/main/apps/web/public/src/img/branding/solanaLogoMark.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "3d3401109aa061dec40a8659f1847817a8e647f98de1e65e76e86a95bbe1f08a"
+    },
+    "mono": {
+      "source": "https://raw.githubusercontent.com/solana-foundation/solana-com/main/apps/web/public/src/img/branding/solanaLogoMark.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "3d3401109aa061dec40a8659f1847817a8e647f98de1e65e76e86a95bbe1f08a"
+    }
+  },
+  "reference": "https://solana.com/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Solana 官网仓库中的渐变标志，单色版保留三段路径。"
+  }
+}

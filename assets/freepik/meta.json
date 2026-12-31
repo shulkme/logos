@@ -1,0 +1,26 @@
+{
+  "slug": "freepik",
+  "name": "Freepik",
+  "component": "FreepikLogo",
+  "category": "design",
+  "aliases": [
+    "矢量图库",
+    "素材"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/freepik.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/freepik.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:Freepik.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #1273EB。"
+  }
+}

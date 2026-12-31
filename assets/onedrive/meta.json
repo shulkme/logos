@@ -1,0 +1,34 @@
+{
+  "slug": "onedrive",
+  "name": "OneDrive",
+  "component": "OneDriveLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "cloud"
+  ],
+  "aliases": [
+    "微软云盘",
+    "Microsoft",
+    "云存储",
+    "Storage"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/onedrive_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "393fe3509c33de52e4dcfb7aece1a5ea41d8114ac1be0d68b13948cc28962f6a"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftonedrive.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "make",
+  "name": "Make",
+  "component": "MakeLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "流程自动化",
+    "Integromat",
+    "工作流",
+    "自动化",
+    "Automation"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/make-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/make.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.make.com/en/press",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

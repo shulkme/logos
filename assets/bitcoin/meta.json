@@ -2,9 +2,10 @@
   "slug": "bitcoin",
   "name": "Bitcoin",
   "component": "BitcoinLogo",
-  "category": "finance",
+  "category": "crypto",
   "aliases": [
-    "比特币"
+    "比特币",
+    "BTC"
   ],
   "status": "draft",
   "variants": {

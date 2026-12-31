@@ -3,8 +3,13 @@
   "name": "Facebook",
   "component": "FacebookLogo",
   "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
   "aliases": [
-    "脸书"
+    "脸书",
+    "社交链接"
   ],
   "status": "draft",
   "variants": {

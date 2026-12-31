@@ -1,0 +1,26 @@
+{
+  "slug": "kubernetes",
+  "name": "Kubernetes",
+  "component": "KubernetesLogo",
+  "category": "ops",
+  "aliases": [
+    "容器编排",
+    "K8s"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/kubernetes/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/kubernetes.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/kubernetes/kubernetes/tree/cac53883f4714452f3084a22e4be20d042a9df33/logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

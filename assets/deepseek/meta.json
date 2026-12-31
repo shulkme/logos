@@ -3,8 +3,14 @@
   "name": "DeepSeek",
   "component": "DeepSeekLogo",
   "category": "ai",
+  "additionalCategories": [
+    "providers",
+    "integrations"
+  ],
   "aliases": [
-    "深度求索"
+    "深度求索",
+    "大模型",
+    "LLM"
   ],
   "status": "draft",
   "variants": {

@@ -1,0 +1,34 @@
+{
+  "slug": "composio",
+  "name": "Composio",
+  "component": "ComposioLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "工具调用",
+    "智能体",
+    "集成",
+    "工作流",
+    "自动化",
+    "Automation"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/composio-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/composio-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://composio.dev",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  },
+  "darkInvert": true
+}

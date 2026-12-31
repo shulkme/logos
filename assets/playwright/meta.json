@@ -1,0 +1,25 @@
+{
+  "slug": "playwright",
+  "name": "Playwright",
+  "component": "PlaywrightLogo",
+  "category": "dev",
+  "aliases": [
+    "浏览器自动化"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/playwright/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/playwright.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/microsoft/playwright.dev/blob/768c59464e5b3270db26fa6a839d022a7e0dd064/static/img/playwright-logo.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

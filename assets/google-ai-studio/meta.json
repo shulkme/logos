@@ -1,0 +1,32 @@
+{
+  "slug": "google-ai-studio",
+  "name": "Google AI Studio",
+  "component": "GoogleAIStudioLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "谷歌开发者平台",
+    "Gemini",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/google-aistudio/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/aistudio.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://aistudio.google.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Lobe Icons。"
+  },
+  "darkInvert": true
+}

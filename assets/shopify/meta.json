@@ -1,0 +1,41 @@
+{
+  "slug": "shopify",
+  "name": "Shopify",
+  "component": "ShopifyLogo",
+  "category": "ecommerce",
+  "additionalCategories": [
+    "integrations",
+    "brands",
+    "business"
+  ],
+  "aliases": [
+    "独立站",
+    "开店",
+    "网店",
+    "商城"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://shopify-assets.shopifycdn.com/static/brand-assets/shopify-shopping-bag.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "2e1a9658062f076a63a011a7cbbc5919bbe040884530daa12d4621813f2b575b",
+      "member": "02 - Glyph/svg/shopify_glyph.svg",
+      "originalSha256": "4db7a16ed5734680c24ed2cee13f132f4c9592727014c2e21b1bdc21bf14faee"
+    },
+    "mono": {
+      "source": "https://shopify-assets.shopifycdn.com/static/brand-assets/shopify-shopping-bag.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "2e1a9658062f076a63a011a7cbbc5919bbe040884530daa12d4621813f2b575b",
+      "member": "02 - Glyph/svg/shopify_glyph_black.svg",
+      "originalSha256": "b7411b8fbc507e2fa649fe7adb175a7f0e28f3d4508fddcf7be2ad80547862d6"
+    }
+  },
+  "reference": "https://www.shopify.com/brand-assets",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Shopify 官方购物袋压缩包中的原色和黑色图形。"
+  }
+}

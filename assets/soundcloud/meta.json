@@ -1,0 +1,29 @@
+{
+  "slug": "soundcloud",
+  "name": "SoundCloud",
+  "component": "SoundCloudLogo",
+  "category": "media",
+  "additionalCategories": [
+    "social"
+  ],
+  "aliases": [
+    "声云",
+    "音频"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/soundcloud.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/soundcloud.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://press.soundcloud.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FF5500。"
+  }
+}

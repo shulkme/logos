@@ -91,8 +91,15 @@ for (const slug of fs.readdirSync('assets').sort()) {
       ],
     ),
   )
-  const { audit, ...product } = meta
-  products.push({ ...product, variants: publicVariants, ...urls })
+  const { audit, additionalCategories = [], ...product } = meta
+  assert(Array.isArray(additionalCategories), slug)
+  const categories = [meta.category, ...additionalCategories]
+  assert(
+    categories.every((c) => typeof c === 'string' && c.length > 0) &&
+      new Set(categories).size === categories.length,
+    slug,
+  )
+  products.push({ ...product, categories, variants: publicVariants, ...urls })
   add(
     'dist/react/' + slug + '.js',
     "'use client'\nimport {createElement} from 'react'\nimport {Logo} from '../runtime.js'\nconst art=" +

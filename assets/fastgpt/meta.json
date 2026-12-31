@@ -1,0 +1,26 @@
+{
+  "slug": "fastgpt",
+  "name": "FastGPT",
+  "component": "FastGPTLogo",
+  "category": "ai",
+  "aliases": [
+    "知识库",
+    "智能体"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/fastgpt-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/fastgpt.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://fastgpt.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "alibaba",
+  "name": "Alibaba",
+  "component": "AlibabaLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "Alibaba.com",
+    "阿里巴巴",
+    "国际站",
+    "B2B"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/alibabadotcom.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/alibabadotcom.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.alibaba.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用该库标注的品牌橙色。"
+  }
+}

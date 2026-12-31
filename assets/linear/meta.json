@@ -3,6 +3,9 @@
   "name": "Linear",
   "component": "LinearLogo",
   "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
   "aliases": [
     "项目管理"
   ],

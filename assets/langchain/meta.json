@@ -1,0 +1,30 @@
+{
+  "slug": "langchain",
+  "name": "LangChain",
+  "component": "LangChainLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "integrations",
+    "dev"
+  ],
+  "aliases": [
+    "大模型应用框架",
+    "编排"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langchain-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langchain.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://langchain.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

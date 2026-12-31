@@ -1,0 +1,28 @@
+{
+  "slug": "lemon-squeezy",
+  "name": "Lemon Squeezy",
+  "component": "LemonSqueezyLogo",
+  "category": "payment",
+  "aliases": [
+    "软件订阅",
+    "收款",
+    "订阅",
+    "Billing"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lemonsqueezy.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lemonsqueezy.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.lemonsqueezy.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FFC233。"
+  }
+}

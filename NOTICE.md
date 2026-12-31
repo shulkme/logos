@@ -4,7 +4,7 @@ The MIT license in LICENSE covers Shulk's code. Logos, trademarks and third-part
 
 项目代码采用 MIT 许可证。第三方标志、商标和图形各有其适用条款。收录不表示品牌背书，也不代表商标授权。请根据使用场景核对品牌规范。
 
-The [source register](https://github.com/shulkme/logos/blob/main/AUDIT.md) identifies original sources, adaptations and community variants. It includes assets from [Simple Icons](https://github.com/simple-icons/simple-icons), [SVG Logos](https://github.com/gilbarbara/logos) and [Lobe Icons](https://github.com/lobehub/lobe-icons). For corrections or removal requests, [open an issue](https://github.com/shulkme/logos/issues).
+The [source register](https://github.com/shulkme/logos/blob/main/AUDIT.md) identifies original sources, adaptations and community variants. It includes assets from [Simple Icons](https://github.com/simple-icons/simple-icons), [SVG Logos](https://github.com/gilbarbara/logos), [Lobe Icons](https://github.com/lobehub/lobe-icons), [Wikimedia Commons](https://commons.wikimedia.org/) and [Wikipedia](https://en.wikipedia.org/). For corrections or removal requests, [open an issue](https://github.com/shulkme/logos/issues).
 
 ## Lobe Icons
 

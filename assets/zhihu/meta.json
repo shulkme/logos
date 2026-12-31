@@ -1,0 +1,26 @@
+{
+  "slug": "zhihu",
+  "name": "Zhihu",
+  "component": "ZhihuLogo",
+  "category": "social",
+  "aliases": [
+    "知乎",
+    "问答"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zhihu.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zhihu.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.zhihu.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用该库标注的品牌色。"
+  }
+}

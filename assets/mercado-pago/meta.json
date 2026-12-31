@@ -1,0 +1,25 @@
+{
+  "slug": "mercado-pago",
+  "name": "Mercado Pago",
+  "component": "MercadoPagoLogo",
+  "category": "payment",
+  "aliases": [
+    "拉美支付"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mercadopago.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mercadopago.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.mercadopago.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #00B1EA。"
+  }
+}

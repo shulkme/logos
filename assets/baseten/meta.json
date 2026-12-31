@@ -1,0 +1,32 @@
+{
+  "slug": "baseten",
+  "name": "Baseten",
+  "component": "BasetenLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "模型部署",
+    "托管",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/baseten.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/baseten.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://baseten.co",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

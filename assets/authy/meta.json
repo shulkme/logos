@@ -1,0 +1,27 @@
+{
+  "slug": "authy",
+  "name": "Authy",
+  "component": "AuthyLogo",
+  "category": "security",
+  "aliases": [
+    "两步验证",
+    "双重认证",
+    "OTP"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/authy/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/authy.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://authy.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

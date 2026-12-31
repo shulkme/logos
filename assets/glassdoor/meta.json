@@ -1,0 +1,26 @@
+{
+  "slug": "glassdoor",
+  "name": "Glassdoor",
+  "component": "GlassdoorLogo",
+  "category": "business",
+  "aliases": [
+    "公司评价",
+    "招聘"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/glassdoor.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/glassdoor.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.glassdoor.com/about/newsroom",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #00A162。"
+  }
+}

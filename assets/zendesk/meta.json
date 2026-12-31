@@ -1,0 +1,30 @@
+{
+  "slug": "zendesk",
+  "name": "Zendesk",
+  "component": "ZendeskLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "客服",
+    "工单"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/zendesk-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zendesk.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://brandland.zendesk.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

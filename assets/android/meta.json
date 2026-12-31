@@ -1,0 +1,26 @@
+{
+  "slug": "android",
+  "name": "Android",
+  "component": "AndroidLogo",
+  "category": "platform",
+  "aliases": [
+    "安卓",
+    "谷歌"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/android-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/android.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

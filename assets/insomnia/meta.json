@@ -1,0 +1,26 @@
+{
+  "slug": "insomnia",
+  "name": "Insomnia",
+  "component": "InsomniaLogo",
+  "category": "dev",
+  "aliases": [
+    "接口测试",
+    "API"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/insomnia/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/insomnia.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://insomnia.rest",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

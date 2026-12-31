@@ -1,0 +1,33 @@
+{
+  "slug": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "component": "MicrosoftClarityLogo",
+  "category": "marketing",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "Clarity",
+    "微软 Clarity",
+    "热力图",
+    "会话回放"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://claritystatic.azureedge.net/images/logo.svg",
+      "origin": "official",
+      "originalSha256": "d9b9b523bd10ddc76f9ebb60a8803ff69c742dc05c9934829ccb3d36291914f8"
+    },
+    "mono": {
+      "source": "https://claritystatic.azureedge.net/images/logo.svg",
+      "origin": "adapted",
+      "originalSha256": "d9b9b523bd10ddc76f9ebb60a8803ff69c742dc05c9934829ccb3d36291914f8"
+    }
+  },
+  "reference": "https://clarity.microsoft.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用官网三角形标志，保留渐变，单色用留白分隔三块色面。"
+  }
+}

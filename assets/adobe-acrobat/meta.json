@@ -1,0 +1,26 @@
+{
+  "slug": "adobe-acrobat",
+  "name": "Adobe Acrobat",
+  "component": "AdobeAcrobatLogo",
+  "category": "design",
+  "aliases": [
+    "PDF",
+    "阅读器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobeacrobatreader.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobeacrobatreader.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://acrobat.adobe.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #EC1C24。"
+  }
+}

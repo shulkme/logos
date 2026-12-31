@@ -1,0 +1,34 @@
+{
+  "slug": "bitbucket",
+  "name": "Bitbucket",
+  "component": "BitbucketLogo",
+  "category": "dev",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
+  "aliases": [
+    "Atlassian",
+    "代码"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@atlaskit/logo@23.4.1/dist/esm/artifacts/logo-components/bitbucket/icon.js",
+      "method": "component",
+      "origin": "official",
+      "originalSha256": "f2434550151580da15ed14830044c83282b96eef25510dddae50fa2213531110"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@atlaskit/logo@23.4.1/dist/esm/artifacts/logo-components/bitbucket/icon.js",
+      "method": "component",
+      "origin": "official",
+      "originalSha256": "c358b52d52db5814ffac929a07b5465592dfa84642e7fb44a6be15287181ecd9"
+    }
+  },
+  "reference": "https://www.atlassian.com/software/bitbucket",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Atlassian 官方组件包的原色和主题化图形。"
+  }
+}

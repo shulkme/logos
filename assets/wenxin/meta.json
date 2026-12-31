@@ -1,0 +1,32 @@
+{
+  "slug": "wenxin",
+  "name": "ERNIE",
+  "component": "ERNIELogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "百度文心一言",
+    "文心大模型",
+    "Baidu",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/wenxin-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/wenxin.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://yiyan.baidu.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

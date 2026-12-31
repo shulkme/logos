@@ -1,0 +1,32 @@
+{
+  "slug": "microsoft-outlook",
+  "name": "Microsoft Outlook",
+  "component": "MicrosoftOutlookLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "communication"
+  ],
+  "aliases": [
+    "微软邮箱",
+    "Office"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/outlook_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "0884e0478f7e073163febe67eaff20be97ae38373b0866c9668f81c2f6bd26c2"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftoutlook.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

@@ -3,6 +3,10 @@
   "name": "Figma",
   "component": "FigmaLogo",
   "category": "design",
+  "additionalCategories": [
+    "integrations",
+    "brands"
+  ],
   "aliases": [
     "设计"
   ],

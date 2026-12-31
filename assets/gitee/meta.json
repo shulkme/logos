@@ -1,0 +1,31 @@
+{
+  "slug": "gitee",
+  "name": "Gitee",
+  "component": "GiteeLogo",
+  "category": "dev",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "码云",
+    "代码"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://gitee.com/static/images/logo.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "e9fae14f61267a1be98e1fd5480a9de6cf1fb13e660791ae1e8cfcaa69ad37a0"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gitee.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://gitee.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网组合标拆出红色圆标，单色版采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mailtrap",
+  "name": "Mailtrap",
+  "component": "MailtrapLogo",
+  "category": "communication",
+  "aliases": [
+    "邮件测试",
+    "邮件",
+    "Email"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mailtrap.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mailtrap.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://mailtrap.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #22D172。"
+  }
+}

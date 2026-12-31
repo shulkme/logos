@@ -1,0 +1,31 @@
+{
+  "slug": "google-chat",
+  "name": "Google Chat",
+  "component": "GoogleChatLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "谷歌聊天",
+    "团队沟通"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fonts.gstatic.com/s/i/productlogos/chat_2020q4/v8/192px.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "8783413557e13d530ba4dc7dac75b8fd89c4ccd5970c5334c63b058bc2f91019"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlechat.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://support.google.com/chat/answer/9455386",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Google 官方产品图标。单色版采用 Simple Icons。"
+  }
+}

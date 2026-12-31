@@ -1,0 +1,26 @@
+{
+  "slug": "ibm",
+  "name": "IBM",
+  "component": "IBMLogo",
+  "category": "brands",
+  "aliases": [
+    "国际商业机器",
+    "蓝色巨人"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/ibm.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/ibm.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.ibm.com/design/language/ibm-logos/8-bar/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #052FAD。"
+  }
+}

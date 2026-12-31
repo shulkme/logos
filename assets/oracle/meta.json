@@ -1,0 +1,26 @@
+{
+  "slug": "oracle",
+  "name": "Oracle",
+  "component": "OracleLogo",
+  "category": "brands",
+  "aliases": [
+    "甲骨文",
+    "数据库"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/oracle.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/oracle.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.oracle.com/opn/index.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #F80000。"
+  }
+}

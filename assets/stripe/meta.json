@@ -1,0 +1,37 @@
+{
+  "slug": "stripe",
+  "name": "Stripe",
+  "component": "StripeLogo",
+  "category": "payment",
+  "additionalCategories": [
+    "integrations",
+    "brands",
+    "business"
+  ],
+  "aliases": [
+    "在线收款",
+    "支付网关",
+    "订阅",
+    "Billing"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "7253e3eb4657773723a696a1f4ad9c8f62794191b9f09c1359db74a51d2d3ae5"
+    },
+    "mono": {
+      "source": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "7253e3eb4657773723a696a1f4ad9c8f62794191b9f09c1359db74a51d2d3ae5"
+    }
+  },
+  "reference": "https://stripe.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网紫色矢量图标，单色版将中心白色区域镂空。"
+  }
+}

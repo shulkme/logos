@@ -1,0 +1,33 @@
+{
+  "slug": "microsoft-teams",
+  "name": "Microsoft Teams",
+  "component": "MicrosoftTeamsLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "communication"
+  ],
+  "aliases": [
+    "微软会议",
+    "协作",
+    "Office"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/teams_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "6ec0e1afd7359a71915430bab4a49554bcfd1f1b881db5108c807ed08f1a0afb"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftteams.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

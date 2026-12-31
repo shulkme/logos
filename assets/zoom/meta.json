@@ -3,6 +3,10 @@
   "name": "Zoom",
   "component": "ZoomLogo",
   "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "brands"
+  ],
   "aliases": [
     "视频会议"
   ],

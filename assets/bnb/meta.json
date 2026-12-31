@@ -1,0 +1,32 @@
+{
+  "slug": "bnb",
+  "name": "BNB",
+  "component": "BNBLogo",
+  "category": "crypto",
+  "aliases": [
+    "币安币",
+    "币安链",
+    "Binance",
+    "BNBChain"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.bnbchain.org/en",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "37af446f81fb87e62b6443e574ca9b9e82ff4a0b606a519ea73920b9e9ab3738"
+    },
+    "mono": {
+      "source": "https://www.bnbchain.org/en",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "37af446f81fb87e62b6443e574ca9b9e82ff4a0b606a519ea73920b9e9ab3738"
+    }
+  },
+  "reference": "https://www.bnbchain.org/en",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "取 BNB Chain 官网组合标中的金色独立图形。"
+  }
+}

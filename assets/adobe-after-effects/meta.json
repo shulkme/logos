@@ -1,0 +1,27 @@
+{
+  "slug": "adobe-after-effects",
+  "name": "Adobe After Effects",
+  "component": "AdobeAfterEffectsLogo",
+  "category": "design",
+  "aliases": [
+    "特效",
+    "动效",
+    "AE"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/adobe-after-effects/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/adobeaftereffects.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.adobe.com/creativecloud.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

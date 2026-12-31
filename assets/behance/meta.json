@@ -1,0 +1,29 @@
+{
+  "slug": "behance",
+  "name": "Behance",
+  "component": "BehanceLogo",
+  "category": "social",
+  "additionalCategories": [
+    "design"
+  ],
+  "aliases": [
+    "设计作品集",
+    "Adobe"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/behance.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/behance.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.behance.net",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #1769FF。"
+  }
+}

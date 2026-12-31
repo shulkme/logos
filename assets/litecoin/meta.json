@@ -1,0 +1,26 @@
+{
+  "slug": "litecoin",
+  "name": "Litecoin",
+  "component": "LitecoinLogo",
+  "category": "crypto",
+  "aliases": [
+    "莱特币",
+    "LTC"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/litecoin.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/litecoin.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://litecoin.org/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用品牌色 #345D9D。"
+  }
+}

@@ -3,6 +3,9 @@
   "name": "Trello",
   "component": "TrelloLogo",
   "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
   "aliases": [
     "看板"
   ],

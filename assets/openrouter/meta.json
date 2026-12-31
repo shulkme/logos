@@ -1,0 +1,33 @@
+{
+  "slug": "openrouter",
+  "name": "OpenRouter",
+  "component": "OpenRouterLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "integrations",
+    "ai"
+  ],
+  "aliases": [
+    "模型路由",
+    "聚合接口",
+    "大模型",
+    "LLM",
+    "Open Router"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openrouter-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/openrouter.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://openrouter.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

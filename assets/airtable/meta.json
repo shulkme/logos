@@ -1,0 +1,31 @@
+{
+  "slug": "airtable",
+  "name": "Airtable",
+  "component": "AirtableLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "多维表格",
+    "在线数据库",
+    "表格",
+    "Spreadsheet"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/airtable/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/airtable.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://airtable.com/newsroom",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

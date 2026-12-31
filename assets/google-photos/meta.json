@@ -1,0 +1,30 @@
+{
+  "slug": "google-photos",
+  "name": "Google Photos",
+  "component": "GooglePhotosLogo",
+  "category": "office",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "谷歌相册"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://fonts.gstatic.com/s/i/productlogos/photos/v10/192px.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "16561b9dd29de5da3339487a1e1aa58d7e64442e23454def278f9a390c41185d"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlephotos.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://partnermarketinghub.withgoogle.com/brands/google-photos/visual-identity/visual-identity/icon/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Google 官方产品图标。单色版采用 Simple Icons。"
+  }
+}

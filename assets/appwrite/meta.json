@@ -1,0 +1,26 @@
+{
+  "slug": "appwrite",
+  "name": "Appwrite",
+  "component": "AppwriteLogo",
+  "category": "cloud",
+  "aliases": [
+    "开源后端",
+    "BaaS"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/appwrite-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/appwrite.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://appwrite.io/assets",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

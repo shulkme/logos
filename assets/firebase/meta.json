@@ -1,0 +1,30 @@
+{
+  "slug": "firebase",
+  "name": "Firebase",
+  "component": "FirebaseLogo",
+  "category": "cloud",
+  "additionalCategories": [
+    "integrations",
+    "data"
+  ],
+  "aliases": [
+    "谷歌",
+    "后端服务"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/firebase-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/firebase.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://firebase.google.com/brand-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

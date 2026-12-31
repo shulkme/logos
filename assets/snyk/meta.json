@@ -1,0 +1,25 @@
+{
+  "slug": "snyk",
+  "name": "Snyk",
+  "component": "SnykLogo",
+  "category": "security",
+  "aliases": [
+    "依赖安全"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/snyk/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/snyk.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://snyk.io/press-kit",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

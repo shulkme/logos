@@ -1,0 +1,26 @@
+{
+  "slug": "clickhouse",
+  "name": "ClickHouse",
+  "component": "ClickHouseLogo",
+  "category": "data",
+  "aliases": [
+    "分析型数据库"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://raw.githubusercontent.com/ClickHouse/ClickHouse/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg",
+      "origin": "adapted",
+      "originalSha256": "575a565a6ed4816571487d5a62863b226c49dad0d63d1e39aab7c537829b4b00"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/clickhouse.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/ClickHouse/ClickHouse/blob/12bd453a43819176d25ecf247033f6cb1af54beb/website/images/logo-clickhouse.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色提取自 ClickHouse 早期官方组合标志，保留黄色竖条，左下红色方块按需求改为橙色。单色采用 Simple Icons。"
+  }
+}

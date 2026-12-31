@@ -3,6 +3,9 @@
   "name": "Twitch",
   "component": "TwitchLogo",
   "category": "media",
+  "additionalCategories": [
+    "oauth"
+  ],
   "aliases": [
     "直播"
   ],

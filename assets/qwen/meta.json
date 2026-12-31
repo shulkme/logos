@@ -3,8 +3,13 @@
   "name": "Qwen",
   "component": "QwenLogo",
   "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
   "aliases": [
-    "阿里通义千问"
+    "阿里通义千问",
+    "大模型",
+    "LLM"
   ],
   "status": "draft",
   "variants": {

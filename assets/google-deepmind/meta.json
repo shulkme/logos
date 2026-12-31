@@ -1,0 +1,31 @@
+{
+  "slug": "google-deepmind",
+  "name": "Google DeepMind",
+  "component": "GoogleDeepMindLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "谷歌深度思维",
+    "Gemini",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepmind-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/deepmind.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://deepmind.google",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

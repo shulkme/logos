@@ -1,0 +1,27 @@
+{
+  "slug": "backblaze",
+  "name": "Backblaze",
+  "component": "BackblazeLogo",
+  "category": "cloud",
+  "aliases": [
+    "云备份",
+    "对象存储",
+    "B2"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/backblaze.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/backblaze.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.backblaze.com/company/news.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #E21E29。"
+  }
+}

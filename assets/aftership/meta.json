@@ -1,0 +1,31 @@
+{
+  "slug": "aftership",
+  "name": "AfterShip",
+  "component": "AfterShipLogo",
+  "category": "ecommerce",
+  "additionalCategories": [
+    "integrations",
+    "business"
+  ],
+  "aliases": [
+    "物流追踪",
+    "包裹查询",
+    "订单跟踪"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/aftership.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/aftership.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.aftership.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的包裹定位标志和品牌色 #FF6B2B。"
+  }
+}

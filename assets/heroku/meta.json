@@ -1,0 +1,26 @@
+{
+  "slug": "heroku",
+  "name": "Heroku",
+  "component": "HerokuLogo",
+  "category": "cloud",
+  "aliases": [
+    "应用托管",
+    "Salesforce"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/heroku-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/heroku.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://devcenter.heroku.com/articles/heroku-brand-guidelines#logos",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

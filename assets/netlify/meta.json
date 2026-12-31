@@ -1,0 +1,29 @@
+{
+  "slug": "netlify",
+  "name": "Netlify",
+  "component": "NetlifyLogo",
+  "category": "cloud",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "前端部署",
+    "托管"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/netlify-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/netlify-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.netlify.com/about/#brand-assets",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版沿用独立标志轮廓。"
+  }
+}

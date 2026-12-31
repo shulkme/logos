@@ -1,0 +1,27 @@
+{
+  "slug": "mastercard",
+  "name": "Mastercard",
+  "component": "MastercardLogo",
+  "category": "payment",
+  "aliases": [
+    "万事达",
+    "万事达卡",
+    "信用卡"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/mastercard/",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mastercard.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.mastercard.com/brandcenter/us/en/download-artwork.html",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从 SVG Logos 的组合标中拆出双色圆形，单色版使用 Simple Icons 的分隔轮廓。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "addtoany",
+  "name": "AddToAny",
+  "component": "AddToAnyLogo",
+  "category": "social",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "分享按钮",
+    "社交分享",
+    "Add to Any"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.addtoany.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "b806e997904cade3618046815dc84d93e7ecaf948f19565cdd773a1fb11a64f2"
+    },
+    "mono": {
+      "source": "https://www.addtoany.com/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "b806e997904cade3618046815dc84d93e7ecaf948f19565cdd773a1fb11a64f2"
+    }
+  },
+  "reference": "https://www.addtoany.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用官网分享按钮内联加号与品牌蓝色圆角底，单色将加号镂空。"
+  }
+}

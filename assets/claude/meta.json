@@ -3,8 +3,13 @@
   "name": "Claude",
   "component": "ClaudeLogo",
   "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
   "aliases": [
-    "Anthropic克劳德"
+    "Anthropic克劳德",
+    "大模型",
+    "LLM"
   ],
   "status": "draft",
   "variants": {

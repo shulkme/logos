@@ -1,0 +1,25 @@
+{
+  "slug": "pnpm",
+  "name": "pnpm",
+  "component": "PnpmLogo",
+  "category": "dev",
+  "aliases": [
+    "包管理器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/pnpm/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pnpm.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://pnpm.io/logos",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

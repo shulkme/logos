@@ -1,0 +1,28 @@
+{
+  "slug": "dhl",
+  "name": "DHL",
+  "component": "DHLLogo",
+  "category": "brands",
+  "aliases": [
+    "敦豪",
+    "快递"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.brandhub.dhl/favicons/favicon.svg",
+      "origin": "official",
+      "originalSha256": "76b31e3d880ecd197a0a078b54ef716c131f2d0d66564eef2f872d6616074967"
+    },
+    "mono": {
+      "source": "https://www.brandhub.dhl/favicons/favicon.svg",
+      "origin": "adapted",
+      "originalSha256": "76b31e3d880ecd197a0a078b54ef716c131f2d0d66564eef2f872d6616074967"
+    }
+  },
+  "reference": "https://www.brandhub.dhl/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 DHL Brand Hub 官方网站图标的单字母 D 与速度线，单色去除黄底并裁去上下留白。"
+  }
+}

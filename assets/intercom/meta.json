@@ -1,0 +1,30 @@
+{
+  "slug": "intercom",
+  "name": "Intercom",
+  "component": "IntercomLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "在线客服",
+    "客户沟通"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/intercom-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/intercom.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.intercom.com/press",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

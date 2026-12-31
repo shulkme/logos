@@ -1,0 +1,30 @@
+{
+  "slug": "v0",
+  "name": "v0",
+  "component": "V0Logo",
+  "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
+  "aliases": [
+    "前端生成",
+    "Vercel"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/v0.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/v0.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://v0.app",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

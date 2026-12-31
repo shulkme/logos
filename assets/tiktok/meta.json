@@ -3,8 +3,14 @@
   "name": "TikTok",
   "component": "TikTokLogo",
   "category": "media",
+  "additionalCategories": [
+    "social",
+    "oauth",
+    "integrations"
+  ],
   "aliases": [
-    "抖音国际版"
+    "抖音国际版",
+    "社交链接"
   ],
   "status": "draft",
   "variants": {

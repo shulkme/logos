@@ -1,0 +1,25 @@
+{
+  "slug": "1password",
+  "name": "1Password",
+  "component": "OnePasswordLogo",
+  "category": "security",
+  "aliases": [
+    "密码管理"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/1password.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/1password.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://1password.com/press",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #145FE4。"
+  }
+}

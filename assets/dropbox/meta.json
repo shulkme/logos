@@ -3,8 +3,15 @@
   "name": "Dropbox",
   "component": "DropboxLogo",
   "category": "cloud",
+  "additionalCategories": [
+    "oauth",
+    "integrations",
+    "brands"
+  ],
   "aliases": [
-    "网盘"
+    "网盘",
+    "云存储",
+    "Storage"
   ],
   "status": "draft",
   "variants": {

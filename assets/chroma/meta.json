@@ -1,0 +1,26 @@
+{
+  "slug": "chroma",
+  "name": "Chroma",
+  "component": "ChromaLogo",
+  "category": "data",
+  "aliases": [
+    "向量数据库",
+    "RAG"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/chroma/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/chroma/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://trychroma.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版以透明度区分重叠区域。"
+  }
+}

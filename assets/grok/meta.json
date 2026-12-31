@@ -1,0 +1,36 @@
+{
+  "slug": "grok",
+  "name": "Grok",
+  "component": "GrokLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
+  "aliases": [
+    "xAI",
+    "格罗克",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://grok.com/images/favicon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "c3db0dfaf760b702b8490c6cbefe07fd8bfe00db43cae6a0acccf768f44d6179"
+    },
+    "mono": {
+      "source": "https://grok.com/images/favicon.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "c3db0dfaf760b702b8490c6cbefe07fd8bfe00db43cae6a0acccf768f44d6179"
+    }
+  },
+  "reference": "https://grok.com/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网图标取出主体路径，移除底板和阴影，使用深色。"
+  }
+}

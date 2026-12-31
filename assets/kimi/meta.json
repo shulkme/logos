@@ -1,0 +1,32 @@
+{
+  "slug": "kimi",
+  "name": "Kimi",
+  "component": "KimiLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
+  "aliases": [
+    "月之暗面",
+    "Moonshot",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/kimi-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/kimi.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.kimi.com/",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的原色和单色图形。"
+  }
+}

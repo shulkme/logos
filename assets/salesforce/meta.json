@@ -1,0 +1,31 @@
+{
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "component": "SalesforceLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations",
+    "brands"
+  ],
+  "aliases": [
+    "客户关系管理",
+    "CRM",
+    "赛富时"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/salesforce/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/salesforce.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://brand.salesforce.com/content/logo-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

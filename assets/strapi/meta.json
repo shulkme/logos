@@ -1,0 +1,26 @@
+{
+  "slug": "strapi",
+  "name": "Strapi",
+  "component": "StrapiLogo",
+  "category": "dev",
+  "aliases": [
+    "内容管理",
+    "CMS"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/strapi-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/strapi.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://handbook.strapi.io/strapi-brand-book-2022/strapi-logo",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

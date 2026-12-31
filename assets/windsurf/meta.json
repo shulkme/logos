@@ -1,0 +1,30 @@
+{
+  "slug": "windsurf",
+  "name": "Windsurf",
+  "component": "WindsurfLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
+  "aliases": [
+    "编程编辑器",
+    "Codeium"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/windsurf.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/windsurf.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://windsurf.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

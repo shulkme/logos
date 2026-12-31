@@ -1,0 +1,32 @@
+{
+  "slug": "linkedin",
+  "name": "LinkedIn",
+  "component": "LinkedInLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
+  "aliases": [
+    "领英",
+    "领英登录",
+    "Microsoft",
+    "社交链接"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/linkedin-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/linkedin-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://brand.linkedin.com/downloads",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "官方 in 素材包未含 SVG，采用 SVG Logos 的独立图形。"
+  }
+}

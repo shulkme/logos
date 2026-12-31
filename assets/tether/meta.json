@@ -1,0 +1,32 @@
+{
+  "slug": "tether",
+  "name": "Tether",
+  "component": "TetherLogo",
+  "category": "crypto",
+  "aliases": [
+    "泰达币",
+    "USDT",
+    "USD₮",
+    "稳定币"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://tether.to/en/brand-assets/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "d33c07bb366a62e0fdb6cb504ae463748630500dc251b13c8edd2d2c6a9404f5"
+    },
+    "mono": {
+      "source": "https://tether.to/en/brand-assets/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "d33c07bb366a62e0fdb6cb504ae463748630500dc251b13c8edd2d2c6a9404f5"
+    }
+  },
+  "reference": "https://tether.to/en/brand-assets/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从 Tether 官网组合标中拆取独立图形。"
+  }
+}

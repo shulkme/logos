@@ -1,0 +1,28 @@
+{
+  "slug": "unionpay",
+  "name": "UnionPay",
+  "component": "UnionPayLogo",
+  "category": "payment",
+  "aliases": [
+    "银联",
+    "中国银联",
+    "云闪付",
+    "银行卡"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/unionpay/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/unionpay/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.unionpayintl.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 三色图形，单色版用蒙版保留中英文字形。"
+  }
+}

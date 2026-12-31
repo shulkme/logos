@@ -1,0 +1,36 @@
+{
+  "slug": "dnb",
+  "name": "Dun & Bradstreet",
+  "component": "DNBLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "D&B",
+    "D&B 邓白氏",
+    "DNB",
+    "邓白氏",
+    "DUNS",
+    "邓白氏编码",
+    "企业征信"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://dnb-officalwebsite.oss-cn-shanghai.aliyuncs.com/New-offical-website/header-logo.svg",
+      "origin": "adapted",
+      "originalSha256": "dbd1ef2a66b91bd7391e185b336c85b5040bda26ba5898403e5df09b66b75edb"
+    },
+    "mono": {
+      "source": "https://dnb-officalwebsite.oss-cn-shanghai.aliyuncs.com/New-offical-website/header-logo.svg",
+      "origin": "adapted",
+      "originalSha256": "dbd1ef2a66b91bd7391e185b336c85b5040bda26ba5898403e5df09b66b75edb"
+    }
+  },
+  "reference": "https://www.dnb.com.cn/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从邓白氏中国官网英文标志中提取双色 & 图形，去除两侧文字。"
+  }
+}

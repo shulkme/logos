@@ -1,0 +1,28 @@
+{
+  "slug": "roo-code",
+  "name": "Roo Code",
+  "component": "RooCodeLogo",
+  "category": "ai",
+  "aliases": [
+    "编程助手",
+    "智能体",
+    "Agent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/roocode.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/roocode.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://roocode.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

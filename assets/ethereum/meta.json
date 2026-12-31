@@ -1,0 +1,31 @@
+{
+  "slug": "ethereum",
+  "name": "Ethereum",
+  "component": "EthereumLogo",
+  "category": "crypto",
+  "aliases": [
+    "以太坊",
+    "以太币",
+    "ETH"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://ethereum.org/images/assets/svgs/eth-diamond-purple.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "7320e64e211db747308cc3e546e5360d42f3790b7a14fba0504573790e17f124"
+    },
+    "mono": {
+      "source": "https://ethereum.org/images/assets/svgs/eth-diamond-black.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "4611f65a00cff2e61dd7815aa59cb1bed0e0a266acca7eafc8212e78c7c7d10e"
+    }
+  },
+  "reference": "https://ethereum.org/en/assets/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官方紫色与黑色钻石图形，保留单色稿的分面透明度。"
+  }
+}

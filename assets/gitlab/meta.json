@@ -3,6 +3,10 @@
   "name": "GitLab",
   "component": "GitLabLogo",
   "category": "dev",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
   "aliases": [
     "代码"
   ],

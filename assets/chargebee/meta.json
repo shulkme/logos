@@ -1,0 +1,27 @@
+{
+  "slug": "chargebee",
+  "name": "Chargebee",
+  "component": "ChargebeeLogo",
+  "category": "payment",
+  "aliases": [
+    "订阅计费",
+    "订阅",
+    "Billing"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/chargebee-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/chargebee-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://chargebee.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mapbox",
+  "name": "Mapbox",
+  "component": "MapboxLogo",
+  "category": "platform",
+  "aliases": [
+    "地图服务",
+    "定位"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/mapbox-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mapbox.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.mapbox.com/about/press/brand-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

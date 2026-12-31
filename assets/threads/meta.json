@@ -1,0 +1,27 @@
+{
+  "slug": "threads",
+  "name": "Threads",
+  "component": "ThreadsLogo",
+  "category": "social",
+  "aliases": [
+    "串串",
+    "Meta"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/threads.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/threads.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.meta.com/brand/resources/instagram/threads",
+  "darkInvert": true,
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 的黑色螺旋图形。"
+  }
+}

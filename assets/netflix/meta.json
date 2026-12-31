@@ -3,6 +3,9 @@
   "name": "Netflix",
   "component": "NetflixLogo",
   "category": "media",
+  "additionalCategories": [
+    "brands"
+  ],
   "aliases": [
     "网飞视频"
   ],

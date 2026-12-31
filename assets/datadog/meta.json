@@ -1,0 +1,31 @@
+{
+  "slug": "datadog",
+  "name": "Datadog",
+  "component": "DatadogLogo",
+  "category": "ops",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "日志",
+    "云监控",
+    "用户行为",
+    "监控"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/datadog-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/datadog.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.datadoghq.com/about/resources",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "product-hunt",
+  "name": "Product Hunt",
+  "component": "ProductHuntLogo",
+  "category": "social",
+  "aliases": [
+    "产品发布",
+    "创业",
+    "PH"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/producthunt/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/producthunt.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.producthunt.com/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "trustpilot",
+  "name": "Trustpilot",
+  "component": "TrustpilotLogo",
+  "category": "business",
+  "aliases": [
+    "用户评价",
+    "信任",
+    "评分",
+    "评价",
+    "Reviews"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/trustpilot.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/trustpilot.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://support.trustpilot.com/hc/en-us/articles/206289947-Trustpilot-Brand-Assets-Style-Guide",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #00B67A。"
+  },
+  "additionalCategories": [
+    "integrations"
+  ]
+}

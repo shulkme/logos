@@ -1,0 +1,30 @@
+{
+  "slug": "aws",
+  "name": "AWS",
+  "component": "AWSLogo",
+  "category": "cloud",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "亚马逊云",
+    "AmazonWebServices"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/aws/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/amazonwebservices.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_Logo.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

@@ -3,6 +3,10 @@
   "name": "Gmail",
   "component": "GmailLogo",
   "category": "office",
+  "additionalCategories": [
+    "integrations",
+    "communication"
+  ],
   "aliases": [
     "谷歌邮箱Google"
   ],

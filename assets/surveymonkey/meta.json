@@ -1,0 +1,26 @@
+{
+  "slug": "surveymonkey",
+  "name": "SurveyMonkey",
+  "component": "SurveyMonkeyLogo",
+  "category": "business",
+  "aliases": [
+    "猴子调查",
+    "问卷"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/surveymonkey.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/surveymonkey.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.surveymonkey.com/mp/brandassets/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #00BF6F。"
+  }
+}

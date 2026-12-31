@@ -1,0 +1,39 @@
+{
+  "slug": "woocommerce",
+  "name": "WooCommerce",
+  "component": "WooCommerceLogo",
+  "category": "ecommerce",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "Woo",
+    "WordPress",
+    "商城",
+    "网店"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://woocommerce.com/wp-content/uploads/2025/01/woo-logos.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "a59ff90335d8ca3d13b53b93630445a8aba3e187869245adad80c3ac52628842",
+      "member": "Woo Logos/Woo_logo_color.svg",
+      "originalSha256": "3ec4eb7f7ba69184d499f83a93b5935be46c4ae23c41a38f62c8ae51b5de1dc0"
+    },
+    "mono": {
+      "source": "https://woocommerce.com/wp-content/uploads/2025/01/woo-logos.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "a59ff90335d8ca3d13b53b93630445a8aba3e187869245adad80c3ac52628842",
+      "member": "Woo Logos/Woo_logo_black.svg",
+      "originalSha256": "20cd400c91c768c774f6f3774dc483f4ca4810805191f3ef95264549f8f22c57"
+    }
+  },
+  "reference": "https://woocommerce.com/brand-and-logo-guidelines/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官方素材包中的紫色与黑色 Woo 标志。"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "sage",
+  "name": "Sage",
+  "component": "SageLogo",
+  "category": "business",
+  "aliases": [
+    "财务会计"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/sage.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/sage.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.sage.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #00D639。"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "vimeo",
+  "name": "Vimeo",
+  "component": "VimeoLogo",
+  "category": "media",
+  "additionalCategories": [
+    "social"
+  ],
+  "aliases": [
+    "视频托管"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/vimeo-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/vimeo.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://press.vimeo.com/brand-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

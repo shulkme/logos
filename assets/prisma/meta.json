@@ -1,0 +1,27 @@
+{
+  "slug": "prisma",
+  "name": "Prisma",
+  "component": "PrismaLogo",
+  "category": "data",
+  "aliases": [
+    "数据库",
+    "ORM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/prisma/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/prisma.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/prisma/presskit/tree/4bcb64181f266723439d955d60afa1c55fefa715",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

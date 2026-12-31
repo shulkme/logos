@@ -1,0 +1,29 @@
+{
+  "slug": "helpscout",
+  "name": "Help Scout",
+  "component": "HelpScoutLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "客户支持",
+    "工单"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/helpscout-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/helpscout.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.helpscout.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

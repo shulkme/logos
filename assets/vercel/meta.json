@@ -3,6 +3,9 @@
   "name": "Vercel",
   "component": "VercelLogo",
   "category": "cloud",
+  "additionalCategories": [
+    "integrations"
+  ],
   "aliases": [
     "部署"
   ],

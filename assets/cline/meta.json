@@ -1,0 +1,32 @@
+{
+  "slug": "cline",
+  "name": "Cline",
+  "component": "ClineLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "dev"
+  ],
+  "aliases": [
+    "编程助手",
+    "VSCode",
+    "智能体",
+    "Agent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/cline-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/cline.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://cline.bot",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Lobe Icons。"
+  },
+  "darkInvert": true
+}

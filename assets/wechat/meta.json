@@ -1,0 +1,33 @@
+{
+  "slug": "wechat",
+  "name": "WeChat",
+  "component": "WeChatLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth",
+    "integrations"
+  ],
+  "aliases": [
+    "微信",
+    "微信登录",
+    "Weixin",
+    "腾讯",
+    "Tencent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/wechat.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/wechat.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://wechat.design/tool/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用该库标注的品牌色。"
+  }
+}

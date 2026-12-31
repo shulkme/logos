@@ -1,0 +1,31 @@
+{
+  "slug": "mastodon",
+  "name": "Mastodon",
+  "component": "MastodonLogo",
+  "category": "social",
+  "aliases": [
+    "长毛象",
+    "联邦宇宙",
+    "Fediverse"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://joinmastodon.org/logos/logo-purple.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "7364fa0c83fcbf9220f80b1ea5ca3b118ca5f8807178b5e75267a0a6c48133e7"
+    },
+    "mono": {
+      "source": "https://joinmastodon.org/logos/logo-black.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "893423fbddd7ff20f40564c55614409191c234be10e8a7a861d1029a2e5b356e"
+    }
+  },
+  "reference": "https://joinmastodon.org/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用品牌页提供的紫色渐变和黑色独立图形。"
+  }
+}

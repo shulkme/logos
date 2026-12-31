@@ -1,0 +1,28 @@
+{
+  "slug": "discover-card",
+  "name": "Discover",
+  "component": "DiscoverLogo",
+  "category": "payment",
+  "aliases": [
+    "发现卡",
+    "银行卡"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+      "origin": "adapted",
+      "originalSha256": "920d3ba62133bfb0c3d8b863d8c84f99a5d60508b092352c83eab1bd0ca97cc5"
+    },
+    "mono": {
+      "source": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+      "origin": "adapted",
+      "originalSha256": "920d3ba62133bfb0c3d8b863d8c84f99a5d60508b092352c83eab1bd0ca97cc5"
+    }
+  },
+  "reference": "https://www.discoverglobalnetwork.com/resources/businesses/signage/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从 Discover 官网标志提取渐变圆盘，搭配绘制的卡片轮廓和右下弧形色块。无文字适配版，非官方受理标志。"
+  }
+}

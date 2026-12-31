@@ -1,0 +1,35 @@
+{
+  "slug": "google-pay",
+  "name": "Google Pay",
+  "component": "GooglePayLogo",
+  "category": "payment",
+  "aliases": [
+    "谷歌支付",
+    "GooglePay",
+    "GPay"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://developers.google.com/static/pay-wallet/products/payments/pay-api/images/Google-Pay-Acceptance.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "a56a5d1c3f4585ed3cce343c5a6a6d9b78045517c0085cfbfcb08595b3f3a371",
+      "member": "Google-Pay-Acceptance/Google-Pay-Acceptance/Google Pay Mark/google-pay-mark_800.svg",
+      "originalSha256": "9ddde73a0e3e8b16e7c518f00380c542c96dbec8b0f80363d5037d905f0bba9d"
+    },
+    "mono": {
+      "source": "https://developers.google.com/static/pay-wallet/products/payments/pay-api/images/Google-Pay-Acceptance.zip",
+      "origin": "adapted",
+      "method": "archive",
+      "archiveSha256": "a56a5d1c3f4585ed3cce343c5a6a6d9b78045517c0085cfbfcb08595b3f3a371",
+      "member": "Google-Pay-Acceptance/Google-Pay-Acceptance/Google Pay Mark/google-pay-mark_800.svg",
+      "originalSha256": "9ddde73a0e3e8b16e7c518f00380c542c96dbec8b0f80363d5037d905f0bba9d"
+    }
+  },
+  "reference": "https://developers.google.com/pay/api/web/guides/brand-guidelines",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Google Pay 官方受理标志，单色版移除白底并保留外框。"
+  }
+}

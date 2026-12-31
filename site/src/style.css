@@ -192,7 +192,7 @@ dialog {
   flex: none;
 }
 .category-scroll {
-  flex: 0 1 calc(9 * var(--group-height));
+  flex: 0 1 auto;
   min-height: calc(2 * var(--group-height));
 }
 .category-viewport {

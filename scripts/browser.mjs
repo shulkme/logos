@@ -60,7 +60,10 @@ try {
     assert.match(await summary.innerText(), /SVG/)
     assert.deepEqual(await actions.boundingBox(), footer)
   }
-  assert.equal(await title(), 'Apple')
+  const products = JSON.parse(
+    fs.readFileSync('preview/generated/catalog.json', 'utf8'),
+  )
+  assert.equal(await title(), products[0].name)
   assert((await page.locator('.tile').count()) > 10)
   const checkBox = async () =>
     assert(
@@ -107,6 +110,63 @@ try {
     }
   }
   await checkActiveMenu()
+  for (const [key, label, query, expected] of [
+    ['integrations', '插件集成', '谷歌表格', 'Google Sheets'],
+    ['providers', 'AI 供应商', 'Anthropic', 'Anthropic'],
+    ['brands', '企业品牌', '英伟达', 'NVIDIA'],
+    ['business', '商业服务', 'Salesforce', 'Salesforce'],
+    ['marketing', '营销分析', 'PostHog', 'PostHog'],
+    ['communication', '消息与邮件', 'Resend', 'Resend'],
+    ['security', '身份与安全', 'Auth0', 'Auth0'],
+    ['data', '数据与存储', 'PostgreSQL', 'PostgreSQL'],
+    ['ops', '监控运维', 'Sentry', 'Sentry'],
+    ['oauth', 'OAuth 登录', 'GitHub', 'GitHub'],
+    ['social', '社交媒体', '小红书', 'Xiaohongshu'],
+    ['ai', '人工智能', '豆包', 'Doubao'],
+    ['payment', '支付方式', '微信支付', 'WeChat Pay'],
+    ['crypto', '数字货币', 'ETH', 'Ethereum'],
+    ['ecommerce', '电商平台', '淘宝', 'Taobao'],
+  ]) {
+    const group = page.locator('.left .group').filter({ hasText: label })
+    const count = products.filter((i) => i.categories.includes(key)).length
+    assert.equal(await group.locator('span').innerText(), String(count))
+    await group.click()
+    assert.equal(new URL(page.url()).searchParams.get('category'), key)
+    if (key === 'oauth') {
+      for (const name of ['Google', 'Apple', 'GitHub', 'WeChat', 'QQ'])
+        assert.equal(await btn(name).count(), 1, name)
+      for (const name of ['Auth0', 'Clerk', 'FusionAuth', 'Okta'])
+        assert.equal(await btn(name).count(), 0, name)
+    }
+    await page.locator('.search input').fill(query)
+    assert.equal(await title(), expected)
+    assert.equal(await page.locator('.identity span').innerText(), label)
+  }
+  await page.locator('.left .group').first().click()
+  await page.locator('.search input').fill('OAuth GitHub')
+  assert.equal(await title(), 'GitHub')
+  await page.locator('.search input').fill('第三方登录 谷歌')
+  assert.equal(await title(), 'Google')
+  await page.locator('.search input').fill('插件市场 Slack')
+  assert.equal(await title(), 'Slack')
+  for (const [query, product] of [
+    ['Google Analytics 4', 'Google Analytics'],
+    ['Meta Pixel', 'Meta'],
+    ['WhatsApp Business', 'WhatsApp'],
+    ['D&B 邓白氏', 'Dun & Bradstreet'],
+    ['Weidian', '微店'],
+  ]) {
+    await page.locator('.search input').fill('插件市场 ' + query)
+    assert.equal(await title(), product)
+  }
+  await page.locator('.search input').fill('AI供应商 OpenRouter')
+  assert.equal(await title(), 'OpenRouter')
+  await page.locator('.search input').fill('OpenAI')
+  assert.equal(await title(), 'OpenAI')
+  assert.equal(await btn('ChatGPT').count(), 1)
+  await page.locator('.search input').fill('X')
+  assert.equal(await title(), 'X')
+  await btn('清空').click()
   async function checkCategoryScroll(panel) {
     const viewport = panel.locator('.category-viewport')
     const thumb = panel.locator('.category-thumb')
@@ -120,7 +180,7 @@ try {
       'none',
     )
     await viewport.hover()
-    await page.mouse.wheel(0, 450)
+    await page.mouse.wheel(0, await viewport.evaluate((el) => el.scrollHeight))
     await page.waitForFunction(() =>
       Array.from(document.querySelectorAll('.category-viewport')).some(
         (el) =>
@@ -135,7 +195,8 @@ try {
     assert.equal(await panel.evaluate((el) => el.scrollTop), 0)
     await viewport.evaluate((el) => (el.scrollTop = 0))
   }
-  assert.equal(await page.locator('.left .category-track').count(), 0)
+  await page.setViewportSize({ width: 1440, height: 1400 })
+  await page.locator('.left .category-track').waitFor({ state: 'detached' })
   await page.setViewportSize({ width: 1200, height: 560 })
   await checkCategoryScroll(page.locator('.left'))
   await page.setViewportSize({ width: 1440, height: 900 })
@@ -277,6 +338,7 @@ try {
     'DeepSeek',
   )
   await btn('清空').click()
+  await page.locator('.search input').fill('Figma')
   await btn('Figma').click()
   await btn('收藏').click()
   await page.reload({ waitUntil: 'networkidle' })
@@ -491,13 +553,15 @@ try {
   await checkCategoryScroll(page.locator('dialog.menu'))
   await page.setViewportSize({ width: 375, height: 812 })
   await page.locator('dialog .group').filter({ hasText: '人工智能' }).click()
-  const products = JSON.parse(
-    fs.readFileSync('preview/generated/catalog.json', 'utf8'),
-  )
-  assert.equal(
-    await page.locator('.product').count(),
-    products.filter((i) => i.category === 'ai').length,
-  )
+  const ai = products.filter((i) => i.categories.includes('ai'))
+  const tiles = page.locator('.product')
+  assert.equal(await tiles.first().getAttribute('title'), ai[0].name)
+  assert((await tiles.count()) < ai.length)
+  await page
+    .locator('.viewport')
+    .evaluate((el) => (el.scrollTop = el.scrollHeight))
+  await btn(ai.at(-1).name).waitFor()
+  assert.equal(await tiles.last().getAttribute('title'), ai.at(-1).name)
   await btn('EN').click()
   await btn('Toggle theme').click()
   await checkBox()
@@ -546,19 +610,38 @@ try {
             top = Math.min(top, y)
             bottom = Math.max(bottom, y)
           }
+          const margins = [left, top, 95 - right, 95 - bottom]
+          const gap = Math.min(left + margins[2], top + margins[3])
+          let tight = gap === 0
+          // A sharp tip may not paint the outermost pixel at 96 px.
+          // In that case require the vector bounds to fill the viewBox.
+          if (gap > 0 && gap <= 2) {
+            const root = new DOMParser().parseFromString(
+              raw,
+              'image/svg+xml',
+            ).documentElement
+            document.body.append(root)
+            const box = root.viewBox.baseVal
+            const bounds = root.getBBox()
+            root.remove()
+            tight = ['x', 'y', 'width', 'height'].every(
+              (key) =>
+                Math.abs(box[key] - bounds[key]) <
+                0.00001 * Math.max(box.width, box.height),
+            )
+          }
           return [
-            [left, top, 95 - right, 95 - bottom],
+            margins,
             a.filter((v, i) => Math.abs(v - b[i]) > 1).length,
+            tight,
           ]
         },
         [raw, markup],
       )
-      const [[left, top, right, bottom], mismatch] = result
+      const [[left, top, right, bottom], mismatch, tight] = result
       assert.equal(mismatch, 0, file + ' raster mismatch')
       assert(
-        Math.min(left + right, top + bottom) === 0 &&
-          Math.abs(left - right) <= 1 &&
-          Math.abs(top - bottom) <= 1,
+        tight && Math.abs(left - right) <= 1 && Math.abs(top - bottom) <= 1,
         file + ' unexpected margins ' + result[0],
       )
     }

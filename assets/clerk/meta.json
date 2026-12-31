@@ -1,0 +1,29 @@
+{
+  "slug": "clerk",
+  "name": "Clerk",
+  "component": "ClerkLogo",
+  "category": "dev",
+  "additionalCategories": [
+    "security"
+  ],
+  "aliases": [
+    "身份认证",
+    "用户登录"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/clerk-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/clerk.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://clerk.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 双色图形与 Simple Icons 单色稿。"
+  }
+}

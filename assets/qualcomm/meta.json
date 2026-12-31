@@ -1,0 +1,25 @@
+{
+  "slug": "qualcomm",
+  "name": "Qualcomm",
+  "component": "QualcommLogo",
+  "category": "brands",
+  "aliases": [
+    "高通"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/qualcomm.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/qualcomm.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.qualcomm.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #3253DC。"
+  }
+}

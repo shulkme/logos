@@ -1,0 +1,27 @@
+{
+  "slug": "substack",
+  "name": "Substack",
+  "component": "SubstackLogo",
+  "category": "social",
+  "aliases": [
+    "订阅",
+    "新闻通讯",
+    "写作"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/substack.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/substack.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://on.substack.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FF6719。"
+  }
+}

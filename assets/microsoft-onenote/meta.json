@@ -1,0 +1,28 @@
+{
+  "slug": "microsoft-onenote",
+  "name": "Microsoft OneNote",
+  "component": "MicrosoftOneNoteLogo",
+  "category": "office",
+  "aliases": [
+    "微软笔记",
+    "Office"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://res.cdn.office.net/files/fabric-cdn-prod_20230815.002/assets/brand-icons/product/svg/onenote_48x1.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "b2a79855b547ff47cd23640fb8b6cb625713ca0880e74654f018d2b88f96a3ec"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftonenote.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.microsoft.com/microsoft-365",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色使用 Microsoft Office 官方产品图标，单色版采用 Simple Icons。"
+  }
+}

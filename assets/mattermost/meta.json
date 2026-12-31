@@ -1,0 +1,25 @@
+{
+  "slug": "mattermost",
+  "name": "Mattermost",
+  "component": "MattermostLogo",
+  "category": "social",
+  "aliases": [
+    "团队聊天"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mattermost.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mattermost.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.mattermost.org/brand-guidelines/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #0058CC。"
+  }
+}

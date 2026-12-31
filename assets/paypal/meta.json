@@ -2,7 +2,12 @@
   "slug": "paypal",
   "name": "PayPal",
   "component": "PayPalLogo",
-  "category": "finance",
+  "category": "payment",
+  "additionalCategories": [
+    "oauth",
+    "integrations",
+    "brands"
+  ],
   "aliases": [
     "贝宝支付"
   ],

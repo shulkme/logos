@@ -1,0 +1,27 @@
+{
+  "slug": "authentik",
+  "name": "authentik",
+  "component": "AuthentikLogo",
+  "category": "security",
+  "aliases": [
+    "身份认证",
+    "单点登录",
+    "SSO"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/authentik.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/authentik.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/goauthentik/authentik/blob/2c64f72ebc57dad9789c1fb799dd7cd39003d043/web/icons/icon.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FD4B2D。"
+  }
+}

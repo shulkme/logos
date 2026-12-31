@@ -1,0 +1,31 @@
+{
+  "slug": "sendgrid",
+  "name": "SendGrid",
+  "component": "SendGridLogo",
+  "category": "communication",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "邮件发送",
+    "Twilio",
+    "邮件",
+    "Email"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/sendgrid-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/sendgrid-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://sendgrid.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版以透明度区分重叠区域。"
+  }
+}

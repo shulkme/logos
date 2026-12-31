@@ -3,6 +3,10 @@
   "name": "Google",
   "component": "GoogleLogo",
   "category": "platform",
+  "additionalCategories": [
+    "oauth",
+    "brands"
+  ],
   "aliases": [
     "谷歌"
   ],

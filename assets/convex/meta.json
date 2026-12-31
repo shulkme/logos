@@ -1,0 +1,30 @@
+{
+  "slug": "convex",
+  "name": "Convex",
+  "component": "ConvexLogo",
+  "category": "data",
+  "aliases": [
+    "实时数据库",
+    "后端"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.convex.dev/logo-color.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "aff1e6fb757cda7fd8ac2a709a1af10d7347511bf163f1aa349a3beb41957567"
+    },
+    "mono": {
+      "source": "https://www.convex.dev/logo-color.svg",
+      "method": "svg",
+      "origin": "adapted",
+      "originalSha256": "aff1e6fb757cda7fd8ac2a709a1af10d7347511bf163f1aa349a3beb41957567"
+    }
+  },
+  "reference": "https://convex.dev",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网组合标拆出三段彩色图形，单色版复用主体轮廓。"
+  }
+}

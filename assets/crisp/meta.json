@@ -1,0 +1,33 @@
+{
+  "slug": "crisp",
+  "name": "Crisp",
+  "component": "CrispLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations",
+    "communication"
+  ],
+  "aliases": [
+    "在线客服",
+    "实时聊天",
+    "Crisp Chat"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://crisp.chat/_crisp/logo_default.CAcEYNWF.svg",
+      "origin": "adapted",
+      "originalSha256": "642f4d3203cc0a4aaf757abc43d4c5a5fc528b3f49bc74125c3c0a13923a11de"
+    },
+    "mono": {
+      "source": "https://crisp.chat/_crisp/logo_default.CAcEYNWF.svg",
+      "origin": "adapted",
+      "originalSha256": "642f4d3203cc0a4aaf757abc43d4c5a5fc528b3f49bc74125c3c0a13923a11de"
+    }
+  },
+  "reference": "https://crisp.chat/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "从官网组合标志提取气泡和渐变，去除文字、滤镜与描边。"
+  }
+}

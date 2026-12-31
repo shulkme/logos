@@ -1,0 +1,26 @@
+{
+  "slug": "plausible",
+  "name": "Plausible",
+  "component": "PlausibleLogo",
+  "category": "marketing",
+  "aliases": [
+    "网站分析",
+    "隐私"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/plausibleanalytics.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/plausibleanalytics.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/plausible/docs/blob/be5c935484e075f1e0caf3c9b3351ddd62348139/static/img/logo.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #5850EC。"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "g2",
+  "name": "G2",
+  "component": "G2Logo",
+  "category": "business",
+  "aliases": [
+    "软件评价",
+    "信任",
+    "评分",
+    "评价",
+    "Reviews"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/g2.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/g2.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.g2.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #FF492C。"
+  }
+}

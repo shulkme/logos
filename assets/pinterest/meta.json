@@ -1,0 +1,33 @@
+{
+  "slug": "pinterest",
+  "name": "Pinterest",
+  "component": "PinterestLogo",
+  "category": "social",
+  "aliases": [
+    "拼趣",
+    "图片收藏"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://s.pinimg.com/webapp/pinterest_favicon-70db4fa7.svg",
+      "origin": "adapted",
+      "method": "svg",
+      "originalSha256": "9ce14f999053fc9552b0b249e8cf4354b2d866b5cf5a7f10aa4fc270886d2aed"
+    },
+    "mono": {
+      "source": "https://s.pinimg.com/webapp/pinterest_favicon-70db4fa7.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "9ce14f999053fc9552b0b249e8cf4354b2d866b5cf5a7f10aa4fc270886d2aed"
+    }
+  },
+  "reference": "https://business.pinterest.com/brand-guidelines/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网矢量图标，原色版指定品牌红。"
+  },
+  "additionalCategories": [
+    "integrations"
+  ]
+}

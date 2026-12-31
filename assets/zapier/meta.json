@@ -1,0 +1,31 @@
+{
+  "slug": "zapier",
+  "name": "Zapier",
+  "component": "ZapierLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "流程自动化",
+    "工作流",
+    "自动化",
+    "Automation"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/zapier-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/zapier-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.figma.com/file/NQFxTCE5pGR3dHZt0DkOyy/Zapier-Brand-Guidelines-%5BExternal%5D?type=design&node-id=101-9701&mode=design",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版沿用独立标志轮廓。"
+  }
+}

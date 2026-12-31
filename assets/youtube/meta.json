@@ -3,8 +3,13 @@
   "name": "YouTube",
   "component": "YouTubeLogo",
   "category": "media",
+  "additionalCategories": [
+    "social",
+    "integrations"
+  ],
   "aliases": [
-    "谷歌视频Google油管"
+    "谷歌视频Google油管",
+    "社交链接"
   ],
   "status": "draft",
   "variants": {

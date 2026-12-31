@@ -1,0 +1,30 @@
+{
+  "slug": "bilibili",
+  "name": "Bilibili",
+  "component": "BilibiliLogo",
+  "category": "social",
+  "additionalCategories": [
+    "media"
+  ],
+  "aliases": [
+    "哔哩哔哩",
+    "B站",
+    "小电视"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bilibili.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bilibili.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.bilibili.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Simple Icons 路径，原色版使用品牌色 #00AEEC。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "steam",
+  "name": "Steam",
+  "component": "SteamLogo",
+  "category": "media",
+  "aliases": [
+    "蒸汽平台",
+    "游戏"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/steam/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/steam.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://partner.steamgames.com/doc/marketing/branding",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

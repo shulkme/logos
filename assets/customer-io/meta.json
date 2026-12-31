@@ -1,0 +1,29 @@
+{
+  "slug": "customer-io",
+  "name": "Customer.io",
+  "component": "CustomerIOLogo",
+  "category": "communication",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "客户消息",
+    "自动化"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/customerio-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/customerio-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://customer.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  }
+}

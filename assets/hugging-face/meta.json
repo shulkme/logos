@@ -1,0 +1,38 @@
+{
+  "slug": "hugging-face",
+  "name": "Hugging Face",
+  "component": "HuggingFaceLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "oauth",
+    "providers",
+    "integrations"
+  ],
+  "aliases": [
+    "抱抱脸",
+    "HuggingFace",
+    "HF",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0"
+    },
+    "mono": {
+      "source": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo-monochrome.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "87ac947dc4f0a9146fcd42aad52b657909bef9860eb284c651a6690e935e0595"
+    }
+  },
+  "reference": "https://huggingface.co/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官方品牌资源库的原色和单色图形。"
+  }
+}

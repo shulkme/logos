@@ -1,0 +1,33 @@
+{
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "component": "AnthropicLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "integrations",
+    "ai"
+  ],
+  "aliases": [
+    "Claude",
+    "克劳德",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/anthropic.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/anthropic.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://anthropic.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

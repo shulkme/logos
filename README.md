@@ -2,9 +2,11 @@
 
 **English** · [简体中文](https://github.com/shulkme/logos/blob/main/README.zh-CN.md)
 
-54 product logos for React, each with a full-color and a monochrome SVG. Switch variants with the `mono` prop, use TypeScript completions, and import only the logos you need.
+505 product logos for React, each with a full-color and a monochrome SVG. Switch variants with the `mono` prop, use TypeScript completions, and import only the logos you need.
 
 [Browse and download](https://shulkme.github.io/logos/) · [Sources](https://github.com/shulkme/logos/blob/main/AUDIT.md) · [Report an issue](https://github.com/shulkme/logos/issues)
+
+Browse [integrations](https://shulkme.github.io/logos/?category=integrations), [AI providers](https://shulkme.github.io/logos/?category=providers), [OAuth sign-in options](https://shulkme.github.io/logos/?category=oauth) or [social media](https://shulkme.github.io/logos/?category=social). A product can appear in multiple categories and has one component across all of them.
 
 ## Install
 

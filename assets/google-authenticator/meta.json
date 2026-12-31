@@ -1,0 +1,27 @@
+{
+  "slug": "google-authenticator",
+  "name": "Google Authenticator",
+  "component": "GoogleAuthenticatorLogo",
+  "category": "security",
+  "aliases": [
+    "谷歌身份验证器",
+    "两步验证",
+    "OTP"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Google_Authenticator_(April_2023).svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googleauthenticator.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:Google_Authenticator_(April_2023).svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Wikimedia Commons 的四色独立符号，单色版采用 Simple Icons。"
+  }
+}

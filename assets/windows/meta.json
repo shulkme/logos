@@ -1,0 +1,26 @@
+{
+  "slug": "windows",
+  "name": "Windows",
+  "component": "WindowsLogo",
+  "category": "platform",
+  "aliases": [
+    "微软操作系统",
+    "Microsoft"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/microsoft-windows-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/windows.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:Windows_logo_-_2021_(Black).svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

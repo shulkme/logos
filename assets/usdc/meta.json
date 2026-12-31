@@ -1,0 +1,38 @@
+{
+  "slug": "usdc",
+  "name": "USDC",
+  "component": "USDCLogo",
+  "category": "crypto",
+  "aliases": [
+    "美元币",
+    "USD-Coin",
+    "USD",
+    "Coin",
+    "Circle",
+    "稳定币"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Pressroom/brandkit/logo-downloads/usdc.zip",
+      "origin": "official",
+      "method": "archive",
+      "archiveSha256": "538ce962b272760340db1ff53e8a26ce28f22a573fcd4bc9681f0fd44e1dfa82",
+      "member": "Token Logo/USDC Token.svg",
+      "originalSha256": "fe4f9d5f34ef4ebeb5d80e1f5ff63dcaf5a0d5495f4adf206e4c3011d1f5c57d"
+    },
+    "mono": {
+      "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/Pressroom/brandkit/logo-downloads/usdc.zip",
+      "origin": "adapted",
+      "method": "archive",
+      "archiveSha256": "538ce962b272760340db1ff53e8a26ce28f22a573fcd4bc9681f0fd44e1dfa82",
+      "member": "Token Logo/USDC Token.svg",
+      "originalSha256": "fe4f9d5f34ef4ebeb5d80e1f5ff63dcaf5a0d5495f4adf206e4c3011d1f5c57d"
+    }
+  },
+  "reference": "https://www.circle.com/pressroom",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Circle 媒体包中的代币图形，单色版保留美元符号和两侧圆弧镂空。"
+  }
+}

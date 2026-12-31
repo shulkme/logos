@@ -1,0 +1,34 @@
+{
+  "slug": "profound",
+  "name": "Profound",
+  "component": "ProfoundLogo",
+  "category": "marketing",
+  "additionalCategories": [
+    "integrations",
+    "ai"
+  ],
+  "aliases": [
+    "GEO",
+    "AI 搜索",
+    "生成式引擎优化"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://static.tryprofound.com/favicons/v1/production/light.svg",
+      "origin": "adapted",
+      "originalSha256": "bd7dd87163654f8cfdce73a03e08959dfabe4f5fddbdcf25e9053cf95dd5a2ae"
+    },
+    "mono": {
+      "source": "https://static.tryprofound.com/favicons/v1/production/light.svg",
+      "origin": "adapted",
+      "originalSha256": "bd7dd87163654f8cfdce73a03e08959dfabe4f5fddbdcf25e9053cf95dd5a2ae"
+    }
+  },
+  "reference": "https://www.tryprofound.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网浅色主题图标轮廓，两个版本均将内侧图形镂空，以便在深色背景下反色。"
+  },
+  "darkInvert": true
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "google-maps",
+  "name": "Google Maps",
+  "component": "GoogleMapsLogo",
+  "category": "platform",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "谷歌地图"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://www.gstatic.com/images/branding/productlogos/maps/v7/192px.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "8cd1a6b63933b799253176a4f9489279672a0c1d223fffaa382fd98accbddead"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlemaps.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:Google_Maps_icon.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Google 官方产品图标。单色版采用 Simple Icons。"
+  }
+}

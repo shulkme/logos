@@ -1,0 +1,27 @@
+{
+  "slug": "railway",
+  "name": "Railway",
+  "component": "RailwayLogo",
+  "category": "cloud",
+  "aliases": [
+    "云服务",
+    "部署"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/railway/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/railway.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://railway.app",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  },
+  "darkInvert": true
+}

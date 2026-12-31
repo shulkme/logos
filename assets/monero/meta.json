@@ -1,0 +1,26 @@
+{
+  "slug": "monero",
+  "name": "Monero",
+  "component": "MoneroLogo",
+  "category": "crypto",
+  "aliases": [
+    "门罗币",
+    "XMR"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/monero/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/monero.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.getmonero.org/press-kit/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 双彩图形和 Simple Icons 单色图形。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "drizzle",
+  "name": "Drizzle ORM",
+  "component": "DrizzleLogo",
+  "category": "data",
+  "aliases": [
+    "数据库",
+    "TypeScript"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/drizzle.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/drizzle.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://orm.drizzle.team",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #C5F74F。"
+  }
+}

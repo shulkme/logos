@@ -1,0 +1,26 @@
+{
+  "slug": "ebay",
+  "name": "eBay",
+  "component": "EBayLogo",
+  "category": "ecommerce",
+  "aliases": [
+    "易贝",
+    "购物"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://www.ebay.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Wikimedia Commons 的四色字标，单色版复用字形路径。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "doubao",
+  "name": "Doubao",
+  "component": "DoubaoLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers"
+  ],
+  "aliases": [
+    "豆包",
+    "字节跳动",
+    "ByteDance",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/doubao-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/doubao.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.doubao.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的原色和单色图形。"
+  }
+}

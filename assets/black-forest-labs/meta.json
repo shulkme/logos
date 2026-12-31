@@ -1,0 +1,33 @@
+{
+  "slug": "black-forest-labs",
+  "name": "Black Forest Labs",
+  "component": "BlackForestLabsLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "黑森林实验室",
+    "FLUX",
+    "BFL",
+    "AI绘图",
+    "图像生成"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/bfl.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/bfl.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://bfl.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

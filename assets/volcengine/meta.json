@@ -1,0 +1,33 @@
+{
+  "slug": "volcengine",
+  "name": "Volcengine",
+  "component": "VolcengineLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "火山引擎",
+    "豆包",
+    "方舟",
+    "ByteDance",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/volcengine-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/volcengine.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://volcengine.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

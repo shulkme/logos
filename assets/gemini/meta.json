@@ -3,25 +3,33 @@
   "name": "Gemini",
   "component": "GeminiLogo",
   "category": "ai",
+  "additionalCategories": [
+    "providers",
+    "integrations"
+  ],
   "aliases": [
-    "谷歌Google双子星"
+    "谷歌Google双子星",
+    "大模型",
+    "LLM"
   ],
   "status": "draft",
   "variants": {
     "color": {
-      "source": "https://www.gstatic.com/images/branding/productlogos/gemini/v1/192px.svg",
-      "origin": "official",
-      "method": "svg",
-      "originalSha256": "2a60c2610c33938a402dc487286f7ba2b02c9816dd448bb34b58af1099cbc3d5"
+      "source": "https://gemini.google/about/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "cf3bb151155d0715ea20a2252eba9b3f6e228c62b2660c9118d6ae0879d66d92"
     },
     "mono": {
-      "source": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/gemini.svg",
-      "origin": "community"
+      "source": "https://gemini.google/about/",
+      "origin": "adapted",
+      "method": "inline",
+      "originalSha256": "cf3bb151155d0715ea20a2252eba9b3f6e228c62b2660c9118d6ae0879d66d92"
     }
   },
   "reference": "https://gemini.google/about/",
   "audit": {
     "date": "2026-12-31",
-    "note": "Google产品图标服务提供矢量星形，另一个渐变文件内嵌位图，未采用"
+    "note": "从 Gemini 官网页头的内联 SVG 提取四色四角星，保留原有色层和模糊效果，移除文字。单色使用同一星形轮廓。"
   }
 }

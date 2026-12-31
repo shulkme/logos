@@ -1,0 +1,26 @@
+{
+  "slug": "razorpay",
+  "name": "Razorpay",
+  "component": "RazorpayLogo",
+  "category": "payment",
+  "aliases": [
+    "印度支付网关"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/razorpay.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/razorpay.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://razorpay.com/newsroom/brand-assets/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #0C2451。"
+  },
+  "darkInvert": true
+}

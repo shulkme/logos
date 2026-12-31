@@ -3,6 +3,10 @@
   "name": "Apple",
   "component": "AppleLogo",
   "category": "platform",
+  "additionalCategories": [
+    "oauth",
+    "brands"
+  ],
   "aliases": [
     "苹果"
   ],

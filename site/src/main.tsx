@@ -20,7 +20,19 @@ import {
   MusicIcon,
   LayersIcon,
   CloudIcon,
-  WalletIcon,
+  PlugIcon,
+  BotIcon,
+  BuildingIcon,
+  StoreIcon,
+  BarChartIcon,
+  MailIcon,
+  ShieldCheckIcon,
+  DatabaseIcon,
+  MonitorIcon,
+  KeyRoundIcon,
+  CreditCardIcon,
+  CurrencyBitcoinIcon,
+  ShoppingBagIcon,
   GlobeIcon,
   SunIcon,
   MoonIcon,
@@ -41,6 +53,7 @@ export type Product = {
   slug: string
   name: string
   category: string
+  categories: string[]
   component: string
   aliases: string[]
   palette?: string[]
@@ -59,15 +72,52 @@ export type Product = {
   reference?: string
 }
 const categories: Record<string, [string, string, typeof GridIcon]> = {
+  integrations: ['插件集成', 'Integrations', PlugIcon],
+  providers: ['AI 供应商', 'AI providers', BotIcon],
   ai: ['人工智能', 'AI', SparklesIcon],
+  oauth: ['OAuth 登录', 'OAuth sign-in', KeyRoundIcon],
+  social: ['社交媒体', 'Social media', MessageIcon],
+  brands: ['企业品牌', 'Companies', BuildingIcon],
+  business: ['商业服务', 'Business', StoreIcon],
+  payment: ['支付方式', 'Payments', CreditCardIcon],
+  ecommerce: ['电商平台', 'E-commerce', ShoppingBagIcon],
+  marketing: ['营销分析', 'Marketing', BarChartIcon],
+  communication: ['消息与邮件', 'Messaging', MailIcon],
+  office: ['办公协作', 'Productivity', LayersIcon],
   design: ['设计工具', 'Design', PaletteIcon],
   dev: ['开发工具', 'Development', CodeIcon],
-  office: ['办公协作', 'Productivity', LayersIcon],
-  social: ['社交通讯', 'Social', MessageIcon],
-  media: ['影音娱乐', 'Media', MusicIcon],
   cloud: ['云服务', 'Cloud', CloudIcon],
+  data: ['数据与存储', 'Data & storage', DatabaseIcon],
+  security: ['身份与安全', 'Security', ShieldCheckIcon],
+  ops: ['监控运维', 'DevOps', MonitorIcon],
+  media: ['影音娱乐', 'Media', MusicIcon],
   platform: ['系统与平台', 'Platforms', GlobeIcon],
-  finance: ['支付金融', 'Finance', WalletIcon],
+  crypto: ['数字货币', 'Crypto', CurrencyBitcoinIcon],
+}
+const categoryKeywords: Record<string, string> = {
+  integrations: '插件市场 集成服务 应用集成 plugin SaaS',
+  providers: 'AI供应商 模型供应商 模型服务商',
+  oauth: '第三方登录 第三方账号 social login sign in',
+  brands: '客户案例 合作伙伴 客户合作 partners customers',
+  social: '页脚 社交通讯 footer',
+  marketing: '数据分析 analytics',
+  communication: '通讯 email',
+  ops: 'monitoring',
+}
+function searchText(item: Product) {
+  return [
+    item.name,
+    item.slug,
+    item.component,
+    ...item.aliases,
+    ...item.categories.flatMap((key) => [
+      key,
+      ...categories[key].slice(0, 2),
+      categoryKeywords[key],
+    ]),
+  ]
+    .join(' ')
+    .toLowerCase()
 }
 function useStored<T>(key: string, initial: T) {
   const k = 'shulk:logos:' + key
@@ -255,39 +305,42 @@ function App() {
     favorites: ['我的收藏', 'Favorites', HeartIcon],
     ...categories,
   }
+  const searchIndex = useMemo(
+    () => new Map(catalog.map((item) => [item.slug, searchText(item)])),
+    [catalog],
+  )
   const { saved, counts, list } = useMemo(() => {
     const counts: Record<string, number> = { all: library.length, favorites: 0 }
     const saved = new Set(favorites)
     for (const i of library) {
-      counts[i.category] = (counts[i.category] || 0) + 1
+      for (const key of i.categories) counts[key] = (counts[key] || 0) + 1
       if (saved.has(i.slug)) counts.favorites++
     }
     const query = q.trim().toLowerCase()
     const terms = query.split(/\s+/)
     function match(i: Product) {
-      const key = i.name.toLowerCase()
       if (!query) return true
-      const fields = [
-        key,
-        i.slug,
-        i.component,
-        ...i.aliases,
-        ...(categories[i.category]?.slice(0, 2) || []),
-      ]
-        .join(' ')
-        .toLowerCase()
+      const fields = searchIndex.get(i.slug)!
       return terms.every((term) => fields.includes(term))
     }
-    const list = library.filter(
-      (i) =>
-        (category === 'all' ||
-          (category === 'favorites'
-            ? saved.has(i.slug)
-            : category === i.category)) &&
-        match(i),
-    )
+    function inCategory(i: Product) {
+      if (category === 'all') return true
+      if (category === 'favorites') return saved.has(i.slug)
+      // Links shared before payments and crypto had separate filters.
+      if (category === 'finance')
+        return i.category === 'payment' || i.category === 'crypto'
+      return i.categories.includes(category)
+    }
+    const list = library.filter((i) => inCategory(i) && match(i))
+    // Keep related products in A–Z order after an exact brand match.
+    if (query) {
+      const exact = list.findIndex(
+        (i) => i.slug === query || i.name.toLowerCase() === query,
+      )
+      if (exact > 0) list.unshift(...list.splice(exact, 1))
+    }
     return { saved, counts, list }
-  }, [library, category, favorites, q])
+  }, [library, category, favorites, q, searchIndex])
   const current = list.find((i) => i.slug === slug) ?? list[0]
   useEffect(() => {
     if (panel === 'menu' || (panel === 'detail' && current))
@@ -390,7 +443,9 @@ function App() {
     <Inspector
       item={current}
       light={light}
-      category={label(current.category)}
+      category={label(
+        current.categories.includes(category) ? category : current.category,
+      )}
       t={t}
       mono={mono}
       favorite={saved.has(current.slug)}

@@ -3,6 +3,10 @@
   "name": "Cloudflare",
   "component": "CloudflareLogo",
   "category": "cloud",
+  "additionalCategories": [
+    "integrations",
+    "brands"
+  ],
   "aliases": [
     "云服务"
   ],

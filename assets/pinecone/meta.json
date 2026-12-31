@@ -1,0 +1,30 @@
+{
+  "slug": "pinecone",
+  "name": "Pinecone",
+  "component": "PineconeLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "向量数据库",
+    "RAG"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/pinecone-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/pinecone-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://pinecone.io",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  },
+  "darkInvert": true
+}

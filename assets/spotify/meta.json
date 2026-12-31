@@ -3,6 +3,10 @@
   "name": "Spotify",
   "component": "SpotifyLogo",
   "category": "media",
+  "additionalCategories": [
+    "oauth",
+    "brands"
+  ],
   "aliases": [
     "音乐"
   ],

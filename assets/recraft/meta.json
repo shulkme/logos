@@ -1,0 +1,32 @@
+{
+  "slug": "recraft",
+  "name": "Recraft",
+  "component": "RecraftLogo",
+  "category": "providers",
+  "additionalCategories": [
+    "ai"
+  ],
+  "aliases": [
+    "矢量生成",
+    "绘图",
+    "AI绘图",
+    "图像生成"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/recraft.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/recraft.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://recraft.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

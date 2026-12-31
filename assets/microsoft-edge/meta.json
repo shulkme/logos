@@ -1,0 +1,25 @@
+{
+  "slug": "microsoft-edge",
+  "name": "Microsoft Edge",
+  "component": "MicrosoftEdgeLogo",
+  "category": "platform",
+  "aliases": [
+    "微软浏览器"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/microsoft-edge/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/microsoftedge.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://support.microsoft.com/en-us/help/17171/microsoft-edge-get-to-know",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

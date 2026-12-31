@@ -1,0 +1,28 @@
+{
+  "slug": "pagerduty",
+  "name": "PagerDuty",
+  "component": "PagerDutyLogo",
+  "category": "ops",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "事件告警"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/pagerduty-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pagerduty.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.pagerduty.com/brand/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "qq",
+  "name": "QQ",
+  "component": "QQLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "腾讯QQ",
+    "Tencent",
+    "企鹅"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/9/99/Tencent_QQ.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@12.4.0/icons/tencentqq.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://im.qq.com/index/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "彩色企鹅取自维基百科，单色轮廓来自 Simple Icons 12。"
+  }
+}

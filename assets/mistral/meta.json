@@ -1,0 +1,35 @@
+{
+  "slug": "mistral",
+  "name": "Mistral AI",
+  "component": "MistralLogo",
+  "category": "ai",
+  "additionalCategories": [
+    "providers",
+    "integrations"
+  ],
+  "aliases": [
+    "密斯特拉尔",
+    "Le",
+    "Chat",
+    "大模型",
+    "LLM"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://mistral.ai/favicon.svg",
+      "origin": "official",
+      "method": "svg",
+      "originalSha256": "66ceaf186f2075da38e5a3c2e46fc0015936e0cb57692d1f8ae0ba565354874d"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/mistral.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://mistral.ai/brand/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用官网像素图形，单色版采用 Lobe Icons 的连续轮廓。"
+  }
+}

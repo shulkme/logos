@@ -1,0 +1,26 @@
+{
+  "slug": "stack-overflow",
+  "name": "Stack Overflow",
+  "component": "StackOverflowLogo",
+  "category": "social",
+  "aliases": [
+    "编程问答",
+    "堆栈溢出"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/stackoverflow-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/stackoverflow.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://stackoverflow.design/brand/logo/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

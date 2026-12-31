@@ -1,0 +1,27 @@
+{
+  "slug": "launchdarkly",
+  "name": "LaunchDarkly",
+  "component": "LaunchDarklyLogo",
+  "category": "marketing",
+  "aliases": [
+    "功能开关",
+    "灰度发布"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/launchdarkly-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/launchdarkly-icon/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://launchdarkly.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  },
+  "darkInvert": true
+}

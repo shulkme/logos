@@ -1,0 +1,29 @@
+{
+  "slug": "twitter",
+  "name": "Twitter",
+  "component": "TwitterLogo",
+  "category": "social",
+  "aliases": [
+    "推特",
+    "蓝鸟",
+    "X",
+    "旧标",
+    "社交链接"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/twitter/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://icon-sets.iconify.design/logos/twitter/",
+      "origin": "adapted"
+    }
+  },
+  "reference": "https://x.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 SVG Logos 图形，单色版将主体路径绑定到继承色。"
+  }
+}

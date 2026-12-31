@@ -3,6 +3,10 @@
   "name": "Microsoft",
   "component": "MicrosoftLogo",
   "category": "platform",
+  "additionalCategories": [
+    "oauth",
+    "brands"
+  ],
   "aliases": [
     "微软"
   ],

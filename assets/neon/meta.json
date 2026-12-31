@@ -1,0 +1,29 @@
+{
+  "slug": "neon",
+  "name": "Neon",
+  "component": "NeonLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "无服务器数据库",
+    "Postgres"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/neon-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/neon.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://neon.com/brand",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

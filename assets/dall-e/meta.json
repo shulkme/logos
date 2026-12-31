@@ -1,0 +1,27 @@
+{
+  "slug": "dall-e",
+  "name": "DALL·E",
+  "component": "DallELogo",
+  "category": "ai",
+  "aliases": [
+    "图像生成",
+    "OpenAI",
+    "AI绘图"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/dalle-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/dalle.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://openai.com/index/dall-e-3/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "bytedance",
+  "name": "ByteDance",
+  "component": "ByteDanceLogo",
+  "category": "brands",
+  "aliases": [
+    "字节跳动",
+    "抖音"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bytedance.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bytedance.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.bytedance.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #3C8CFF。"
+  }
+}

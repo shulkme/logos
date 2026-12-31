@@ -1,0 +1,27 @@
+{
+  "slug": "llamaindex",
+  "name": "LlamaIndex",
+  "component": "LlamaIndexLogo",
+  "category": "ai",
+  "aliases": [
+    "知识库",
+    "检索增强",
+    "RAG"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/llamaindex-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/llamaindex.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://llamaindex.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

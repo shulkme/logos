@@ -1,0 +1,29 @@
+{
+  "slug": "hermes-agent",
+  "name": "Hermes Agent",
+  "component": "HermesAgentLogo",
+  "category": "ai",
+  "aliases": [
+    "爱马仕",
+    "智能体",
+    "NousResearch",
+    "Agent"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/hermesagent.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/hermesagent.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://github.com/NousResearch/hermes-agent",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Lobe Icons 的单色图形，原色版以黑色显示。"
+  },
+  "darkInvert": true
+}

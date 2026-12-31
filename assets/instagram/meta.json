@@ -1,0 +1,32 @@
+{
+  "slug": "instagram",
+  "name": "Instagram",
+  "component": "InstagramLogo",
+  "category": "social",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "照片墙",
+    "IG",
+    "Ins",
+    "Meta",
+    "社交链接"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/instagram.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://about.meta.com/brand/resources/instagram/instagram-brand/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Wikimedia Commons 的渐变应用图标与 Simple Icons 的相机轮廓。"
+  }
+}

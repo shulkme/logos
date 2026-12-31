@@ -1,0 +1,26 @@
+{
+  "slug": "pixabay",
+  "name": "Pixabay",
+  "component": "PixabayLogo",
+  "category": "design",
+  "aliases": [
+    "免费图库"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pixabay.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pixabay.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://pixabay.com",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #191B26。"
+  },
+  "darkInvert": true
+}

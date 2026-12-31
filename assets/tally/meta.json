@@ -1,0 +1,34 @@
+{
+  "slug": "tally",
+  "name": "Tally",
+  "component": "TallyLogo",
+  "category": "business",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "在线表单",
+    "问卷"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://tally.so/favicon.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "fefba3256dcca1455cc4db0076dd3e9494c50edb6768b4a15ea8c9f5ea10d408"
+    },
+    "mono": {
+      "source": "https://tally.so/favicon.svg",
+      "method": "svg",
+      "origin": "official",
+      "originalSha256": "fefba3256dcca1455cc4db0076dd3e9494c50edb6768b4a15ea8c9f5ea10d408"
+    }
+  },
+  "reference": "https://tally.so",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用官网黑色独立图形。"
+  },
+  "darkInvert": true
+}

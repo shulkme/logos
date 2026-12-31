@@ -1,0 +1,26 @@
+{
+  "slug": "obs-studio",
+  "name": "OBS Studio",
+  "component": "OBSStudioLogo",
+  "category": "media",
+  "aliases": [
+    "直播录屏"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/obsstudio.svg",
+      "origin": "adapted"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/obsstudio.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://commons.wikimedia.org/wiki/File:OBS.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "使用 Simple Icons 的矢量轮廓，原色版使用该库标注的 #302E31。"
+  },
+  "darkInvert": true
+}

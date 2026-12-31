@@ -1,0 +1,25 @@
+{
+  "slug": "vllm",
+  "name": "vLLM",
+  "component": "VLLMLogo",
+  "category": "ai",
+  "aliases": [
+    "模型推理部署"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/vllm-color.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/vllm.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://vllm.ai",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "采用 Lobe Icons 对应的彩色和单色矢量。"
+  }
+}

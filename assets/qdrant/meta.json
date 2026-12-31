@@ -1,0 +1,29 @@
+{
+  "slug": "qdrant",
+  "name": "Qdrant",
+  "component": "QdrantLogo",
+  "category": "data",
+  "additionalCategories": [
+    "integrations"
+  ],
+  "aliases": [
+    "向量数据库",
+    "RAG"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/qdrant-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/qdrant.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.svg",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

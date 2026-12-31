@@ -1,0 +1,26 @@
+{
+  "slug": "discourse",
+  "name": "Discourse",
+  "component": "DiscourseLogo",
+  "category": "social",
+  "aliases": [
+    "论坛",
+    "社区"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://icon-sets.iconify.design/logos/discourse-icon/",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/discourse.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://www.discourse.org",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "原色采用 SVG Logos，单色采用 Simple Icons。"
+  }
+}

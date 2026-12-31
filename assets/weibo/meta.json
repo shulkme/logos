@@ -1,0 +1,30 @@
+{
+  "slug": "weibo",
+  "name": "Weibo",
+  "component": "WeiboLogo",
+  "category": "social",
+  "additionalCategories": [
+    "oauth"
+  ],
+  "aliases": [
+    "微博",
+    "新浪微博",
+    "Sina"
+  ],
+  "status": "draft",
+  "variants": {
+    "color": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/6/6e/Sina_Weibo.svg",
+      "origin": "community"
+    },
+    "mono": {
+      "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/sinaweibo.svg",
+      "origin": "community"
+    }
+  },
+  "reference": "https://weibo.com/",
+  "audit": {
+    "date": "2026-12-31",
+    "note": "彩色图形取自维基百科，单色版采用 Simple Icons。"
+  }
+}
